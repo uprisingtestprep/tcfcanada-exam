@@ -1,0 +1,3002 @@
+[
+ {
+  "id": 1,
+  "domain": "comprehension_orale",
+  "front": "Combien de questions compte l'épreuve de compréhension orale du TCF Canada et quelle est sa durée ?",
+  "back": "L'épreuve de compréhension orale comporte 39 questions à choix multiple et dure 35 minutes. Cela laisse un peu plus de 50 secondes par question en moyenne, écoute des enregistrements comprise."
+ },
+ {
+  "id": 2,
+  "domain": "comprehension_ecrite",
+  "front": "Combien de questions compte l'épreuve de compréhension écrite du TCF Canada et quelle est sa durée ?",
+  "back": "La compréhension écrite comporte 39 questions à choix multiple en 60 minutes. Il faut donc viser environ une minute et demie par question, en gardant un peu de temps pour relire les réponses douteuses."
+ },
+ {
+  "id": 3,
+  "domain": "comprehension_orale",
+  "front": "Combien d'options de réponse trouve-t-on dans chaque question de compréhension orale ?",
+  "back": "Chaque question propose quatre options, notées A, B, C et D, dont une seule est correcte. Exemple : « Que propose la femme ? » appelle un seul choix parmi les quatre possibilités."
+ },
+ {
+  "id": 4,
+  "domain": "comprehension_ecrite",
+  "front": "Combien d'options de réponse trouve-t-on dans chaque question de compréhension écrite ?",
+  "back": "Comme en compréhension orale, il y a quatre options, de A à D, et une seule bonne réponse. Les trois autres sont des distracteurs qui reprennent souvent des mots du texte."
+ },
+ {
+  "id": 5,
+  "domain": "comprehension_orale",
+  "front": "Sur quelle échelle la compréhension orale est-elle notée au TCF Canada ?",
+  "back": "La compréhension orale est notée de 0 à 699 points. Ce score est ensuite converti en niveau NCLC ou CLB, et il est aussi relié aux niveaux du Cadre européen de référence, de A1 à C2."
+ },
+ {
+  "id": 6,
+  "domain": "comprehension_ecrite",
+  "front": "Sur quelle échelle la compréhension écrite est-elle notée au TCF Canada ?",
+  "back": "La compréhension écrite est notée de 0 à 699 points, comme la compréhension orale. Le score obtenu est converti en niveau NCLC ou CLB pour chaque compétence séparément."
+ },
+ {
+  "id": 7,
+  "domain": "comprehension_orale",
+  "front": "Que signifie le sigle NCLC et à quoi sert-il pour un candidat au TCF Canada ?",
+  "back": "NCLC signifie Niveaux de compétence linguistique canadiens. C'est l'échelle officielle, de 1 à 12, qui exprime votre niveau de français, et vos résultats au test sont convertis dans cette échelle."
+ },
+ {
+  "id": 8,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie le sigle CLB et quel est son lien avec le NCLC ?",
+  "back": "CLB signifie Canadian Language Benchmarks, c'est la version anglaise du NCLC. Les deux échelles vont de 1 à 12 et décrivent le même niveau de compétence, l'une en français, l'autre en anglais."
+ },
+ {
+  "id": 9,
+  "domain": "comprehension_orale",
+  "front": "Quelle organisation corrige et délivre les résultats du TCF Canada ?",
+  "back": "Le TCF Canada est conçu par France Éducation international, qui en assure l'évaluation. Les QCM ont une seule bonne réponse, et les productions écrites et orales sont évaluées selon des critères établis. L'oral est enregistré et noté par un second correcteur formé."
+ },
+ {
+  "id": 10,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles sont les quatre épreuves du TCF Canada ?",
+  "back": "Le TCF Canada comprend la compréhension orale, la compréhension écrite, l'expression écrite et l'expression orale. Les deux premières sont des QCM, les deux autres des productions de trois tâches chacune."
+ },
+ {
+  "id": 11,
+  "domain": "comprehension_orale",
+  "front": "Quels sont les niveaux du Cadre européen auxquels le TCF fait référence ?",
+  "back": "Le cadre comporte six niveaux : A1 et A2 pour l'utilisateur élémentaire, B1 et B2 pour l'utilisateur indépendant, C1 et C2 pour l'utilisateur expérimenté. Le TCF situe votre niveau sur cette échelle."
+ },
+ {
+  "id": 12,
+  "domain": "comprehension_ecrite",
+  "front": "Quel niveau du Cadre européen correspond à un utilisateur indépendant avancé ?",
+  "back": "Le niveau B2 correspond à un utilisateur indépendant avancé (« vantage »). Il comprend les idées principales de textes complexes et discute avec spontanéité. Le niveau B1 est l'étape précédente."
+ },
+ {
+  "id": 13,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi lire les options de réponse quand elles sont visibles ?",
+  "back": "Si les options sont visibles avant l'écoute, parcourez-les : elles vous indiquent ce qu'il faut repérer, un lieu, un chiffre, une intention. Vous écoutez ainsi de façon ciblée au lieu de tout retenir sans objectif."
+ },
+ {
+  "id": 14,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la première étape pour aborder une question de compréhension écrite ?",
+  "back": "Lisez d'abord la question, puis survolez le texte pour trouver l'information demandée. Lire la consigne avant le document évite de se perdre dans les détails inutiles et fait gagner un temps précieux."
+ },
+ {
+  "id": 15,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi une option qui reprend exactement les mots de l'audio est-elle parfois un piège ?",
+  "back": "Les distracteurs utilisent souvent des mots entendus mais dans un autre sens. Exemple : le locuteur dit « je ne prendrai pas le train », et l'option « il prend le train » est fausse malgré le vocabulaire commun."
+ },
+ {
+  "id": 16,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi une option qui copie une phrase du texte peut-elle être fausse ?",
+  "back": "Un distracteur peut citer le texte tout en changeant un détail essentiel, comme une date, une négation ou un sujet. Vérifiez toujours que le sens complet de l'option correspond à ce que dit le texte."
+ },
+ {
+  "id": 17,
+  "domain": "comprehension_orale",
+  "front": "Combien de fois chaque enregistrement de la compréhension orale est-il diffusé ?",
+  "back": "Chaque enregistrement n'est diffusé qu'une seule fois, et la question est posée après l'enregistrement. Il faut donc s'entraîner à comprendre dès la première écoute, sans compter sur une seconde chance, en gardant votre attention constante."
+ },
+ {
+  "id": 18,
+  "domain": "comprehension_ecrite",
+  "front": "Dans quel ordre de difficulté les questions de compréhension écrite sont-elles présentées ?",
+  "back": "Les questions vont des plus faciles aux plus difficiles, avec des documents de plus en plus longs et abstraits. Assurez-vous donc les premiers points sans traîner, afin de garder du temps pour la fin."
+ },
+ {
+  "id": 19,
+  "domain": "comprehension_orale",
+  "front": "Que faire quand on ne comprend pas une question de compréhension orale ?",
+  "back": "Choisissez la réponse qui vous paraît la plus probable, passez à la suite et ne restez pas bloqué. Un seul passage manqué ne doit pas vous faire perdre la concentration pour les questions suivantes."
+ },
+ {
+  "id": 20,
+  "domain": "comprehension_ecrite",
+  "front": "Vaut-il mieux laisser une question de compréhension écrite sans réponse ?",
+  "back": "Il vaut mieux répondre à toutes les questions, au besoin par déduction : une case vide ne peut rien rapporter. Vérifiez les consignes officielles de votre session pour les règles de notation."
+ },
+ {
+  "id": 21,
+  "domain": "comprehension_orale",
+  "front": "Quel est l'intérêt d'écouter des radios francophones pendant la préparation ?",
+  "back": "Écouter Radio-Canada, RFI ou d'autres radios habitue l'oreille à des débits et des accents variés. Une écoute quotidienne de 15 à 30 minutes est plus efficace qu'une longue séance hebdomadaire."
+ },
+ {
+  "id": 22,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles sources de lecture aident à se préparer à la compréhension écrite ?",
+  "back": "Lisez des articles de presse comme Le Devoir ou La Presse, des annonces, des courriels et des notices. La variété des types de documents prépare aux textes de longueur et de registre différents du test."
+ },
+ {
+  "id": 23,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi est-il utile de connaître plusieurs accents du français pour l'épreuve orale ?",
+  "back": "Les locuteurs peuvent avoir des accents variés de la francophonie, par exemple québécois ou français. S'exposer à ces variétés réduit la surprise le jour du test, par exemple pour des mots comme « char » ou « magasiner » au Québec."
+ },
+ {
+  "id": 24,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il connaître le vocabulaire canadien en compréhension écrite ?",
+  "back": "Certains textes évoquent la vie au Canada : services publics, logement, emploi. Savoir ce que sont une « carte d'assurance maladie » ou un « bail » vous aide à comprendre rapidement les documents du quotidien."
+ },
+ {
+  "id": 25,
+  "domain": "comprehension_orale",
+  "front": "Comment bien repérer les chiffres, dates et horaires en compréhension orale ?",
+  "back": "Écrivez-les en notes dès que vous les entendez, car ils changent souvent au fil du dialogue. Exemple : « La réunion est reportée de mardi à jeudi, à quatorze heures trente »."
+ },
+ {
+  "id": 26,
+  "domain": "comprehension_ecrite",
+  "front": "Comment traiter les chiffres, dates et horaires dans un texte à lire ?",
+  "back": "Soulignez-les mentalement et comparez-les avec les options. Les pièges portent souvent sur des détails comme un jour reporté, une heure modifiée ou un montant corrigé plus bas dans le document."
+ },
+ {
+  "id": 27,
+  "domain": "comprehension_orale",
+  "front": "Que désigne le terme « distracteur » dans un QCM de compréhension orale ?",
+  "back": "Un distracteur est une option fausse mais plausible. Elle correspond souvent à un détail entendu dans l'enregistrement, mais pas à la question posée. Savoir les reconnaître évite beaucoup d'erreurs d'inattention."
+ },
+ {
+  "id": 28,
+  "domain": "comprehension_ecrite",
+  "front": "Que désigne le terme « distracteur » dans un QCM de compréhension écrite ?",
+  "back": "Un distracteur est une option fausse conçue pour paraître juste : elle reprend un mot du texte, ou l'idée inverse. Pour l'écarter, vérifiez chaque mot de l'option contre le passage correspondant."
+ },
+ {
+  "id": 29,
+  "domain": "comprehension_orale",
+  "front": "Comment repérer l'intention d'un locuteur dans un enregistrement ?",
+  "back": "Écoutez le ton et les verbes de parole : « je regrette », « je vous conseille », « je refuse ». L'intention peut être de s'excuser, de conseiller ou de se plaindre, même sans que le mot soit dit directement."
+ },
+ {
+  "id": 30,
+  "domain": "comprehension_ecrite",
+  "front": "Comment identifier l'intention de l'auteur d'un texte ?",
+  "back": "Demandez-vous pourquoi le texte est écrit : informer, convaincre, réclamer ou inviter. Les marqueurs comme « nous vous informons », « je souhaite contester » ou « nous vous invitons » révèlent le but du document."
+ },
+ {
+  "id": 31,
+  "domain": "comprehension_orale",
+  "front": "Comment repérer la relation entre deux locuteurs dans un dialogue ?",
+  "back": "Observez le vouvoiement ou le tutoiement, le registre et les formules. Un « Madame la directrice » indique un cadre professionnel, tandis qu'un « salut, ça va ? » signale plutôt une relation amicale."
+ },
+ {
+  "id": 32,
+  "domain": "comprehension_ecrite",
+  "front": "Comment repérer le registre de langue d'un texte ?",
+  "back": "Le registre familier, courant ou soutenu se lit dans le vocabulaire et les formules. Un courriel qui commence par « Madame, Monsieur » et se termine par « veuillez agréer » est écrit dans un registre soutenu."
+ },
+ {
+  "id": 33,
+  "domain": "comprehension_orale",
+  "front": "Comment fonctionnent les reformulations entre l'audio et les options ?",
+  "back": "Les options sont rarement identiques à l'enregistrement : elles emploient des synonymes. Si le locuteur dit « il est épuisé », l'option correcte pourra dire « il est très fatigué »."
+ },
+ {
+  "id": 34,
+  "domain": "comprehension_ecrite",
+  "front": "Comment fonctionnent les synonymes entre le texte et les options ?",
+  "back": "La bonne réponse paraphrase souvent le passage au lieu de le copier. Si le texte indique « les prix ont grimpé », l'option correcte pourra affirmer que « le coût de la vie a augmenté »."
+ },
+ {
+  "id": 35,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi la négation demande-t-elle une attention particulière à l'écoute ?",
+  "back": "Un petit mot change tout le sens : « ne … pas », « ne … que », « sans ». Dans « il n'y a que deux places », la restriction est essentielle, et la prendre pour une négation totale conduit à l'erreur."
+ },
+ {
+  "id": 36,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi la négation et la restriction sont-elles importantes en lecture ?",
+  "back": "Les mots comme « ne … que », « aucun », « sauf » ou « seulement » précisent les limites. Exemple : « Le service n'est offert qu'aux résidents » exclut toute autre personne, ce que les options testent souvent."
+ },
+ {
+  "id": 37,
+  "domain": "comprehension_orale",
+  "front": "Quel intérêt y a-t-il à noter des mots-clés pendant l'écoute ?",
+  "back": "De courtes notes, comme un nom, un chiffre ou une décision, soulagent la mémoire. Évitez cependant d'écrire des phrases entières, car vous risqueriez de rater la suite de l'enregistrement."
+ },
+ {
+  "id": 38,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle méthode permet de repérer rapidement l'information dans un long texte ?",
+  "back": "Pratiquez la lecture en survol : lisez les titres, les premières phrases de chaque paragraphe et les mots en gras. Retournez ensuite au passage utile pour lire en détail la partie qui répond à la question."
+ },
+ {
+  "id": 39,
+  "domain": "comprehension_orale",
+  "front": "Comment se préparer aux annonces publiques en compréhension orale ?",
+  "back": "Entraînez-vous avec des annonces de gare, d'aéroport ou de magasin. Elles contiennent des informations brèves : un numéro de quai, un retard, une porte. Retenez ce qui concerne directement l'auditeur."
+ },
+ {
+  "id": 40,
+  "domain": "comprehension_ecrite",
+  "front": "Comment aborder les petites annonces, affiches et courriels en lecture ?",
+  "back": "Ces documents courts donnent des informations pratiques : horaires, tarifs, conditions. Repérez qui écrit, à qui, pourquoi, puis cherchez les détails demandés. Les questions portent souvent sur une condition ou une exception."
+ },
+ {
+  "id": 41,
+  "domain": "comprehension_orale",
+  "front": "Comment s'entraîner avec des messages de répondeur et conversations téléphoniques ?",
+  "back": "Ces enregistrements comptent des hésitations, des répétitions et des mots d'excuse. Entraînez-vous à repérer l'essentiel malgré cela : qui appelle, pourquoi, et ce qu'on demande à la personne de faire."
+ },
+ {
+  "id": 42,
+  "domain": "comprehension_ecrite",
+  "front": "Comment aborder un article d'opinion en compréhension écrite ?",
+  "back": "Cherchez d'abord la thèse de l'auteur, puis ses arguments et les exemples qui l'appuient. Les connecteurs comme « en revanche », « pourtant » ou « en effet » signalent les changements d'orientation du texte."
+ },
+ {
+  "id": 43,
+  "domain": "comprehension_orale",
+  "front": "Comment un score de compréhension orale est-il utilisé pour une demande d'immigration ?",
+  "back": "Le niveau NCLC obtenu en compréhension orale est évalué séparément des trois autres compétences. Chaque compétence compte individuellement, donc un point faible dans une seule épreuve peut limiter votre profil global."
+ },
+ {
+  "id": 44,
+  "domain": "comprehension_ecrite",
+  "front": "Comment un score de compréhension écrite est-il utilisé pour une demande d'immigration ?",
+  "back": "Le score de compréhension écrite est converti en niveau NCLC propre à cette compétence. Il est examiné séparément de l'oral, ce qui explique pourquoi il faut préparer chaque épreuve avec le même sérieux."
+ },
+ {
+  "id": 45,
+  "domain": "comprehension_orale",
+  "front": "Pendant combien de temps les résultats du TCF Canada sont-ils valables ?",
+  "back": "L'attestation de résultats est valable deux ans. Prévoyez donc votre dossier d'immigration dans ce délai, et vérifiez les exigences de votre programme sur les sources officielles avant de vous inscrire."
+ },
+ {
+  "id": 46,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il vérifier les règles actuelles auprès des sources officielles ?",
+  "back": "Les conditions d'inscription, les tarifs et les exigences de score peuvent changer. Avant de planifier, consultez le site de France Éducation international et celui du gouvernement du Canada pour obtenir l'information à jour."
+ },
+ {
+  "id": 47,
+  "domain": "comprehension_orale",
+  "front": "Comment bâtir un plan de préparation de huit semaines pour la compréhension orale ?",
+  "back": "Faites d'abord un test de départ, puis écoutez chaque jour pendant 30 minutes. Alternez écoute globale et écoute ciblée, et réservez la dernière semaine aux simulations chronométrées dans les conditions de l'examen."
+ },
+ {
+  "id": 48,
+  "domain": "comprehension_ecrite",
+  "front": "Comment bâtir un plan de préparation de huit semaines pour la compréhension écrite ?",
+  "back": "Commencez par un test de niveau, lisez chaque jour un document différent et notez le vocabulaire nouveau. Pendant les deux dernières semaines, faites des séries de 39 questions en 60 minutes."
+ },
+ {
+  "id": 49,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi tenir un journal d'erreurs pour la compréhension orale ?",
+  "back": "Notez chaque erreur avec sa cause : mot inconnu, chiffre mal entendu, piège de négation. Relire ce journal chaque semaine révèle vos points faibles récurrents et oriente efficacement vos révisions."
+ },
+ {
+  "id": 50,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi tenir un journal d'erreurs pour la compréhension écrite ?",
+  "back": "Classez vos fautes par type : vocabulaire, inférence, connecteur ou manque de temps. Après deux semaines, les profils se dessinent, et vous savez où concentrer vos efforts plutôt que de réviser au hasard."
+ },
+ {
+  "id": 51,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi s'entraîner avec un chronomètre à 35 minutes ?",
+  "back": "Les simulations de 39 questions en 35 minutes vous habituent au rythme réel. Vous apprenez à passer rapidement à la question suivante et à rester concentré sans fléchir jusqu'à la fin."
+ },
+ {
+  "id": 52,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi s'entraîner avec un chronomètre à 60 minutes ?",
+  "back": "Une simulation de 39 questions en 60 minutes révèle votre vitesse de lecture réelle. Si vous dépassez le temps, notez à quelles questions vous avez perdu du temps pour corriger votre stratégie."
+ },
+ {
+  "id": 53,
+  "domain": "comprehension_orale",
+  "front": "Comment se déroule l'arrivée au centre d'examen ?",
+  "back": "Consultez votre convocation pour connaître l'heure, le lieu, les pièces d'identité exigées et les règles en cas de retard. L'épreuve orale se passe en centre d'examen avec un examinateur."
+ },
+ {
+  "id": 54,
+  "domain": "comprehension_ecrite",
+  "front": "Quels objets et documents sont à prévoir le jour du test ?",
+  "back": "Apportez la pièce d'identité mentionnée dans votre convocation. Dans la salle d'examen, les notes, dictionnaires, livres et appareils d'enregistrement ne sont pas autorisés. Pour l'écoute, le port d'un casque est recommandé."
+ },
+ {
+  "id": 55,
+  "domain": "comprehension_orale",
+  "front": "Comment gérer son stress le jour du test de compréhension orale ?",
+  "back": "Dormez bien la veille, mangez léger et respirez calmement avant le début. Une fois l'enregistrement lancé, concentrez-vous sur la question en cours plutôt que sur celle que vous venez de manquer."
+ },
+ {
+  "id": 56,
+  "domain": "comprehension_ecrite",
+  "front": "Comment gérer son temps pendant la compréhension écrite le jour du test ?",
+  "back": "Ne passez pas trop de temps sur une question difficile : répondez par déduction et avancez. Si le format vous permet de revenir en arrière, utilisez le temps restant pour la reprendre."
+ },
+ {
+  "id": 57,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi est-il important de connaître le format avant le jour du test ?",
+  "back": "Connaître le nombre de questions, la durée et les quatre options supprime les surprises. Un candidat qui comprend la structure de l'épreuve passe moins de temps à lire les consignes et plus à répondre."
+ },
+ {
+  "id": 58,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi est-il utile de passer un test d'évaluation avant la préparation ?",
+  "back": "Un test de départ vous situe sur l'échelle de A1 à C2 et indique les compétences à renforcer. Comparez-le ensuite à un test final pour mesurer vos progrès et ajuster le plan de travail."
+ },
+ {
+  "id": 59,
+  "domain": "comprehension_orale",
+  "front": "Quel est le rapport entre le score de 0 à 699 et le niveau NCLC ?",
+  "back": "Le score est converti en niveau NCLC selon une table de correspondance officielle. Ne devinez pas les seuils : vérifiez la grille publiée par les autorités canadiennes, car elle peut être mise à jour."
+ },
+ {
+  "id": 60,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle différence y a-t-il entre l'échelle de 0 à 699 et celle de 0 à 20 ?",
+  "back": "La plage 0 à 699 concerne la compréhension orale et écrite, corrigées par QCM. La plage 0 à 20 concerne l'expression écrite et orale, évaluées par des correcteurs. Les deux sont ensuite converties en NCLC."
+ },
+ {
+  "id": 61,
+  "domain": "comprehension_orale",
+  "front": "Les épreuves orale et écrite de compréhension suffisent-elles pour obtenir un profil complet ?",
+  "back": "Non, le TCF Canada comprend aussi l'expression écrite et l'expression orale. Les quatre compétences sont évaluées, et chacune est convertie en niveau NCLC distinct dans le résultat final."
+ },
+ {
+  "id": 62,
+  "domain": "comprehension_ecrite",
+  "front": "Les compétences de compréhension sont-elles notées par des correcteurs humains ?",
+  "back": "Les épreuves de compréhension sont des QCM avec une seule bonne réponse. Les productions écrites et orales sont évaluées par des correcteurs selon des critères établis."
+ },
+ {
+  "id": 63,
+  "domain": "comprehension_orale",
+  "front": "Quel rôle jouent les connecteurs entendus dans un dialogue ?",
+  "back": "Les mots comme « mais », « donc » ou « pourtant » indiquent une opposition, une conséquence ou une concession. Après un « mais », l'information principale se trouve souvent : c'est elle que la question vise."
+ },
+ {
+  "id": 64,
+  "domain": "comprehension_ecrite",
+  "front": "Quel rôle jouent les connecteurs logiques dans un texte à lire ?",
+  "back": "Ils révèlent la structure : « d'abord », « ensuite », « en revanche », « par conséquent ». Repérer ces mots permet de suivre l'argumentation et de savoir où chercher la réponse sans tout relire."
+ },
+ {
+  "id": 65,
+  "domain": "comprehension_orale",
+  "front": "Comment reconnaître une opinion dans un enregistrement oral ?",
+  "back": "Les expressions comme « à mon avis », « je trouve que », « il me semble » introduisent une opinion. Distinguez-les des faits : une question peut demander ce que pense le locuteur, pas ce qui est vrai."
+ },
+ {
+  "id": 66,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distinguer un fait d'une opinion dans un texte ?",
+  "back": "Un fait peut se vérifier, comme une date ou un chiffre. Une opinion contient des jugements : « malheureusement », « il faudrait », « c'est regrettable ». Les questions demandent souvent la position de l'auteur."
+ },
+ {
+  "id": 67,
+  "domain": "comprehension_orale",
+  "front": "Quelle astuce aide à comprendre un débit rapide ?",
+  "back": "Écoutez des documents à vitesse normale, puis un peu accélérés, avant de revenir au rythme réel. Cette habitude rend le débit de l'examen plus confortable. Concentrez-vous sur les mots porteurs de sens."
+ },
+ {
+  "id": 68,
+  "domain": "comprehension_ecrite",
+  "front": "Comment améliorer sa vitesse de lecture en français ?",
+  "back": "Lisez chaque jour sans traduire mot à mot et ne vous arrêtez pas sur chaque terme inconnu. Devinez le sens par le contexte, puis vérifiez après. Cette pratique rend la lecture plus fluide."
+ },
+ {
+  "id": 69,
+  "domain": "comprehension_orale",
+  "front": "Comment utiliser les sous-titres ou transcriptions pour progresser ?",
+  "back": "Écoutez un extrait sans lire, puis relisez la transcription pour repérer ce que vous avez manqué. Notez les liaisons et les mots courts qui vous ont échappé, puis réécoutez le passage."
+ },
+ {
+  "id": 70,
+  "domain": "comprehension_ecrite",
+  "front": "Comment enrichir son vocabulaire pour la compréhension écrite ?",
+  "back": "Tenez une liste de mots rencontrés dans vos lectures, avec une phrase d'exemple. Regroupez-les par thème : travail, logement, santé. Révisez la liste régulièrement pour fixer ce vocabulaire."
+ },
+ {
+  "id": 71,
+  "domain": "comprehension_orale",
+  "front": "Quels thèmes reviennent souvent dans les situations de la vie quotidienne à l'oral ?",
+  "back": "On rencontre le travail, le logement, les services publics, les transports et les loisirs. Se familiariser avec le lexique de ces thèmes aide à comprendre rapidement des échanges ordinaires."
+ },
+ {
+  "id": 72,
+  "domain": "comprehension_ecrite",
+  "front": "Quels types de documents peut-on rencontrer en compréhension écrite ?",
+  "back": "Le test présente des documents variés : messages courts, annonces, articles ou textes argumentatifs. S'exercer sur chaque type habitue le lecteur aux conventions propres à chaque format."
+ },
+ {
+  "id": 73,
+  "domain": "comprehension_orale",
+  "front": "Comment éviter de se laisser distraire par une réponse précédente ?",
+  "back": "Une fois la réponse choisie, tournez la page mentalement. Penser à la question d'avant vous fait manquer le début de l'enregistrement suivant. Gardez votre attention sur le présent."
+ },
+ {
+  "id": 74,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi ne faut-il pas relire tout le texte pour chaque question ?",
+  "back": "Relire en entier coûte trop de temps. Après un premier survol, retournez directement au passage visé par la question. Cela permet de garder un rythme régulier sur l'ensemble des 39 questions."
+ },
+ {
+  "id": 75,
+  "domain": "comprehension_orale",
+  "front": "Que faut-il faire si un bruit gêne l'écoute au centre d'examen ?",
+  "back": "Signalez le problème au surveillant selon les consignes du centre, sans attendre la fin de l'épreuve. Réagir rapidement vaut mieux que de perdre des questions."
+ },
+ {
+  "id": 76,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire si un problème technique survient pendant l'épreuve ?",
+  "back": "Levez la main et prévenez le surveillant dès que possible. Ne tentez pas de résoudre vous-même le problème, et suivez les consignes du centre."
+ },
+ {
+  "id": 77,
+  "domain": "comprehension_orale",
+  "front": "Comment se préparer mentalement à la veille du test ?",
+  "back": "Révisez légèrement vos notes, préparez vos documents et couchez-vous tôt. Évitez les nouvelles notions la veille, car elles créent de l'anxiété sans bénéfice réel pour le lendemain."
+ },
+ {
+  "id": 78,
+  "domain": "comprehension_ecrite",
+  "front": "Comment organiser la dernière semaine avant le TCF Canada ?",
+  "back": "Faites deux ou trois simulations complètes, relisez votre journal d'erreurs et reposez-vous. Évitez de surcharger les derniers jours, car la fatigue nuit à la concentration au moment de lire."
+ },
+ {
+  "id": 79,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi la compréhension orale est-elle souvent jugée difficile par les candidats ?",
+  "back": "L'audio n'est diffusé qu'une seule fois et le débit est réel. Contrairement à la lecture, vous ne contrôlez pas le rythme. Une pratique régulière avec des documents authentiques réduit cette difficulté."
+ },
+ {
+  "id": 80,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi la compréhension écrite récompense-t-elle une lecture stratégique ?",
+  "back": "Le temps de 60 minutes est suffisant si l'on lit avec méthode. Cherchez les mots de la question dans le texte et éliminez les options fausses, plutôt que de lire chaque phrase avec la même intensité."
+ },
+ {
+  "id": 81,
+  "domain": "comprehension_orale",
+  "front": "Que signifie éliminer des options à l'écoute ?",
+  "back": "Pendant l'audio, rayez mentalement les options contredites par ce que vous entendez. Il reste moins de choix à la fin. Cette technique fonctionne bien quand vous n'êtes pas sûr de la bonne réponse."
+ },
+ {
+  "id": 82,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie la technique d'élimination en lecture ?",
+  "back": "Elle consiste à écarter les options clairement fausses, par exemple celles qui contredisent le texte ou qui ajoutent une information absente. Si deux options restent, comparez-les avec le passage précis."
+ },
+ {
+  "id": 83,
+  "domain": "comprehension_orale",
+  "front": "Quel est l'effet de l'intonation sur le sens d'une phrase entendue ?",
+  "back": "Une montée de la voix signale une question ou un doute, un ton ferme indique une décision. Une phrase comme « Vous venez demain ? » peut être une invitation ou une simple vérification."
+ },
+ {
+  "id": 84,
+  "domain": "comprehension_ecrite",
+  "front": "Comment la ponctuation aide-t-elle à comprendre un texte ?",
+  "back": "Les virgules, les guillemets et les deux-points structurent le sens. Des guillemets indiquent souvent une citation ou un terme employé avec distance, ce qui peut changer la réponse attendue."
+ },
+ {
+  "id": 85,
+  "domain": "comprehension_orale",
+  "front": "Comment tirer parti d'une pause entre deux documents ?",
+  "back": "S'il y a une pause, utilisez-la pour lire les options de la question suivante. Cette anticipation vous permet de démarrer l'écoute avec un objectif clair, plutôt que de découvrir la tâche après le début."
+ },
+ {
+  "id": 86,
+  "domain": "comprehension_ecrite",
+  "front": "Comment répondre avec soin sur l'écran ou la feuille de réponses ?",
+  "back": "Choisissez avec soin la réponse voulue et vérifiez que vous répondez bien à la bonne question. Une erreur de report peut coûter le point d'une question alors que vous aviez la bonne réponse."
+ },
+ {
+  "id": 87,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi faut-il maîtriser les verbes de la vie courante à l'oral ?",
+  "back": "Dans les dialogues, les verbes comme « reporter », « annuler », « réserver » ou « déménager » portent l'information essentielle. Les connaître sous plusieurs formes vous aide à suivre la situation."
+ },
+ {
+  "id": 88,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il maîtriser les temps verbaux en lecture ?",
+  "back": "Le temps du verbe situe l'action : passé composé, futur ou conditionnel. Dans « la réunion aurait lieu demain », le conditionnel signale une information non confirmée, détail que les options peuvent tester."
+ },
+ {
+  "id": 89,
+  "domain": "comprehension_orale",
+  "front": "Comment s'entraîner efficacement avec des documents authentiques ?",
+  "back": "Choisissez des podcasts, des bulletins d'information et des émissions québécoises. Écoutez d'abord pour l'idée générale, puis réécoutez pour les détails, et enfin vérifiez votre compréhension avec une transcription."
+ },
+ {
+  "id": 90,
+  "domain": "comprehension_ecrite",
+  "front": "Comment s'entraîner efficacement avec des articles authentiques ?",
+  "back": "Lisez un article court chaque jour, résumez-le en deux phrases et notez trois mots nouveaux. Cette routine développe à la fois la compréhension, le vocabulaire et la capacité de synthèse."
+ },
+ {
+  "id": 91,
+  "domain": "comprehension_orale",
+  "front": "Quel bilan faire après chaque simulation de compréhension orale ?",
+  "back": "Comptez vos points, puis analysez chaque erreur : étiez-vous pressé, le vocabulaire était-il inconnu, l'accent difficile ? Fixez un objectif précis pour la prochaine séance à partir de ce bilan."
+ },
+ {
+  "id": 92,
+  "domain": "comprehension_ecrite",
+  "front": "Quel bilan faire après chaque simulation de compréhension écrite ?",
+  "back": "Calculez votre score et mesurez votre temps par section. Repérez les questions où vous avez hésité longtemps, car elles révèlent des lacunes de vocabulaire ou de stratégie à corriger en priorité."
+ },
+ {
+  "id": 93,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi s'inscrire à l'avance au test ?",
+  "back": "Les places dans les centres peuvent être limitées selon les périodes. Prévoyez donc votre inscription bien avant la date limite de votre dossier, en consultant les dates proposées par le centre agréé."
+ },
+ {
+  "id": 94,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi garder une copie de la convocation et des confirmations ?",
+  "back": "La convocation précise la date, l'heure, le lieu et les pièces à apporter. La conserver, sur papier ou en version numérique, évite les mauvaises surprises le jour de l'épreuve et en cas de question administrative."
+ },
+ {
+  "id": 95,
+  "domain": "comprehension_orale",
+  "front": "Combien de tâches comptent les épreuves d'expression, par opposition aux épreuves de compréhension ?",
+  "back": "L'expression écrite et l'expression orale comptent chacune trois tâches, alors que les compréhensions sont des séries de 39 QCM. Les tâches de production sont évaluées sur une échelle de 0 à 20."
+ },
+ {
+  "id": 96,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la durée de l'épreuve d'expression écrite, et pourquoi la citer en révisant la lecture ?",
+  "back": "L'expression écrite dure 60 minutes pour trois tâches. Lire beaucoup de textes modèles, comme des courriels et des articles, nourrit directement votre vocabulaire et votre sens de la structure pour écrire."
+ },
+ {
+  "id": 97,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi l'écoute active est-elle préférable à l'écoute passive pendant la préparation ?",
+  "back": "Écouter en faisant autre chose développe peu la compétence. L'écoute active demande un but : répondre à des questions, noter des idées ou résumer. Elle entraîne l'attention exigée par le test."
+ },
+ {
+  "id": 98,
+  "domain": "comprehension_ecrite",
+  "front": "Comment une bonne compréhension écrite aide-t-elle aussi les épreuves d'expression ?",
+  "back": "Lire des textes variés vous fournit des structures de phrases et des connecteurs réutilisables. Un candidat qui lit régulièrement écrit plus facilement des phrases correctes et nuancées dans ses productions."
+ },
+ {
+  "id": 99,
+  "domain": "comprehension_orale",
+  "front": "Quelle erreur courante commettent les candidats en compréhension orale ?",
+  "back": "Beaucoup choisissent l'option contenant un mot entendu sans vérifier le sens. Pour l'éviter, demandez-vous ce que la question veut vraiment savoir et si l'option y répond, pas seulement si elle sonne familière."
+ },
+ {
+  "id": 100,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle erreur courante commettent les candidats en compréhension écrite ?",
+  "back": "Beaucoup se fient à leurs connaissances personnelles plutôt qu'au texte. La bonne réponse est toujours fondée sur le document : si l'information n'y figure pas, l'option ne peut pas être retenue."
+ },
+ {
+  "id": 101,
+  "domain": "comprehension_orale",
+  "front": "Que faire avec la question et les options de compréhension orale avant ou après l'enregistrement ?",
+  "back": "La question est posée après l'enregistrement. Si le format vous laisse voir la question avant le son, utilisez ce temps pour repérer le type d'information demandé. Sinon, écoutez en cherchant le lieu, l'heure ou l'opinion."
+ },
+ {
+  "id": 102,
+  "domain": "comprehension_orale",
+  "front": "Combien de questions comporte la compréhension orale du TCF Canada et quelle est sa durée ?",
+  "back": "Elle comprend 39 questions à choix multiple et dure 35 minutes. Cela laisse très peu de temps par question, donc il faut gérer son rythme dès le début."
+ },
+ {
+  "id": 103,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi est-il utile de repérer les mots clés dans une question avant l'écoute ?",
+  "back": "Les mots clés indiquent l'information à guetter : qui, où, quand, pourquoi. Pendant l'audio, votre oreille cible ces éléments au lieu de tout retenir. Exemple : « à quelle heure part le train ? »"
+ },
+ {
+  "id": 104,
+  "domain": "comprehension_orale",
+  "front": "Que faire quand on n'a pas compris un passage de l'enregistrement ?",
+  "back": "Ne vous arrêtez pas sur ce passage, car l'audio continue et vous risquez de perdre la suite. Choisissez l'option la plus probable, passez à la question suivante et gardez votre énergie pour les prochains documents."
+ },
+ {
+  "id": 105,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi ne faut-il pas choisir une option simplement parce qu'elle contient un mot entendu dans l'audio ?",
+  "back": "Les distracteurs reprennent souvent des mots de l'enregistrement mais en changent le sens. Il faut comprendre l'idée entière. Exemple : on entend « gare » dans une phrase qui dit que la gare est fermée."
+ },
+ {
+  "id": 106,
+  "domain": "comprehension_orale",
+  "front": "Comment repérer un piège de chiffres dans un dialogue, par exemple un prix corrigé par le locuteur ?",
+  "back": "Écoutez jusqu'au bout, car le locuteur peut se reprendre : « Cela coûte quinze euros, non, pardon, cinquante. » Notez rapidement les deux chiffres et retenez la version finale."
+ },
+ {
+  "id": 107,
+  "domain": "comprehension_orale",
+  "front": "Comment éviter de perdre du temps entre deux questions à l'oral ?",
+  "back": "Dès que vous avez répondu, tournez votre attention vers la suite. Hésiter trop longtemps sur une réponse fait manquer le début du document suivant."
+ },
+ {
+  "id": 108,
+  "domain": "comprehension_orale",
+  "front": "Quel rôle jouent les connecteurs comme « mais », « pourtant » et « en revanche » dans l'écoute ?",
+  "back": "Ils annoncent souvent un changement d'idée ou une opposition. L'information importante vient fréquemment juste après. Exemple : « Le projet semblait facile, mais il a pris deux ans. »"
+ },
+ {
+  "id": 109,
+  "domain": "comprehension_orale",
+  "front": "Comment reconnaître l'idée principale d'un document sonore plutôt qu'un simple détail ?",
+  "back": "L'idée principale revient plusieurs fois, souvent au début et à la fin, avec des mots différents. Un détail n'apparaît qu'une fois. Posez-vous : de quoi parle-t-on dans l'ensemble du document ?"
+ },
+ {
+  "id": 110,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi la prise de notes doit-elle rester très brève pendant l'écoute ?",
+  "back": "Si le centre permet de noter, écrire trop de mots vous fait rater la suite. Notez seulement des chiffres, des noms ou des abréviations personnelles. Un seul mot par idée suffit pour retrouver la réponse."
+ },
+ {
+  "id": 111,
+  "domain": "comprehension_orale",
+  "front": "Que signifie être un auditeur actif lors de l'épreuve de compréhension orale ?",
+  "back": "C'est anticiper ce qui va venir, relier les phrases entre elles et vérifier ses hypothèses avec les options. Vous ne subissez pas le son, vous cherchez des informations précises pendant que le document avance."
+ },
+ {
+  "id": 112,
+  "domain": "comprehension_orale",
+  "front": "Comment le ton de la voix aide-t-il à comprendre l'attitude du locuteur ?",
+  "back": "L'intonation montre la surprise, l'ironie, la colère ou l'enthousiasme, même quand les mots restent neutres. Une phrase comme « Quelle belle journée » dite sur un ton las peut signifier le contraire."
+ },
+ {
+  "id": 113,
+  "domain": "comprehension_orale",
+  "front": "Que faire si deux options semblent correctes après l'écoute ?",
+  "back": "Comparez-les avec ce que le locuteur a dit exactement. Éliminez celle qui exagère, généralise ou contredit un détail. Si le doute persiste, choisissez la plus précise plutôt que la plus vague."
+ },
+ {
+  "id": 114,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi faut-il répondre à toutes les questions, même quand on hésite ?",
+  "back": "Une réponse laissée vide ne peut rapporter aucun point. Répondez à toutes les questions avec la meilleure option possible avant la fin du temps."
+ },
+ {
+  "id": 115,
+  "domain": "comprehension_orale",
+  "front": "Comment s'entraîner à écouter du français au quotidien pour progresser en compréhension orale ?",
+  "back": "Écoutez régulièrement radio, podcasts et journaux télévisés francophones, par exemple de Radio-Canada. Commencez avec des sous-titres puis sans. Résumez ensuite en deux phrases ce que vous avez compris."
+ },
+ {
+  "id": 116,
+  "domain": "comprehension_orale",
+  "front": "Quels niveaux du Cadre européen le TCF Canada permet-il d'évaluer à l'oral ?",
+  "back": "Les niveaux vont de A1 à C2. Les premières questions sont courtes et simples, puis les documents deviennent plus longs, rapides et abstraits, afin de situer précisément le niveau d'écoute du candidat."
+ },
+ {
+  "id": 117,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi les premières questions sont-elles souvent plus faciles que les dernières en compréhension orale ?",
+  "back": "Le test progresse par difficulté croissante. Les premières portent sur des situations simples du quotidien, les dernières sur des sujets plus complexes. Ne perdez pas de temps sur les premières, gardez votre concentration pour les dernières."
+ },
+ {
+  "id": 118,
+  "domain": "comprehension_orale",
+  "front": "Comment la reformulation entre l'audio et les options complique-t-elle le choix de la bonne réponse ?",
+  "back": "La bonne option dit presque toujours la même chose avec d'autres mots. Exemple : on entend « Le magasin ferme tôt le dimanche » et l'option écrit « Les horaires sont réduits en fin de semaine »."
+ },
+ {
+  "id": 119,
+  "domain": "comprehension_orale",
+  "front": "Comment gérer l'anxiété au moment où l'enregistrement démarre ?",
+  "back": "Respirez calmement et fixez votre attention sur le premier mot que vous entendez. Acceptez de ne pas tout comprendre : le test est conçu ainsi. Une seule question ratée ne doit pas gâcher la suivante."
+ },
+ {
+  "id": 120,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi est-il dangereux de revenir sur une question précédente pendant que l'audio continue ?",
+  "back": "Votre attention se détourne du document en cours et vous risquez de manquer plusieurs informations. Finissez la question actuelle, puis passez à la suivante. Les enregistrements ne sont écoutés qu'une seule fois."
+ },
+ {
+  "id": 121,
+  "domain": "comprehension_orale",
+  "front": "Quelles sont les caractéristiques d'une annonce publique entendue dans une gare ou un aéroport ?",
+  "back": "Elle donne des informations pratiques brèves : numéro de train, quai, heure, retard. Le ton est neutre et la voix articulée. Exemple : « Le train pour Lyon partira avec dix minutes de retard. »"
+ },
+ {
+  "id": 122,
+  "domain": "comprehension_orale",
+  "front": "Quelle information faut-il guetter en priorité dans une annonce de magasin ou de supermarché ?",
+  "back": "Cherchez la promotion, le rayon concerné, le prix et la durée de l'offre. L'annonce vise à attirer le client, donc le vocabulaire est positif. Exemple : « Aujourd'hui seulement, deux produits pour le prix d'un. »"
+ },
+ {
+  "id": 123,
+  "domain": "comprehension_orale",
+  "front": "Comment reconnaître un message laissé sur un répondeur téléphonique ?",
+  "back": "Il commence par une salutation, donne un nom, un motif et souvent un numéro à rappeler. Le locuteur ne reçoit pas de réponse. Exemple : « Bonjour, c'est Marie, je vous appelle au sujet du rendez-vous. »"
+ },
+ {
+  "id": 124,
+  "domain": "comprehension_orale",
+  "front": "Quel est l'intérêt de bien identifier la relation entre les interlocuteurs d'un dialogue ?",
+  "back": "Savoir s'ils sont collègues, amis ou client et vendeur aide à comprendre le registre, les demandes et le but de l'échange. Le vouvoiement ou le tutoiement donne d'ailleurs un indice rapide."
+ },
+ {
+  "id": 125,
+  "domain": "comprehension_orale",
+  "front": "Que cherche-t-on d'abord dans un dialogue entre deux personnes qui organisent une sortie ?",
+  "back": "Repérez la proposition, l'objection éventuelle et la décision finale. Le piège habituel est qu'une option évoquée en premier soit refusée ensuite. Écoutez donc la conclusion pour savoir ce qu'ils retiennent."
+ },
+ {
+  "id": 126,
+  "domain": "comprehension_orale",
+  "front": "Quelles sont les particularités d'une interview radiophonique dans le test de compréhension orale ?",
+  "back": "Un journaliste pose des questions et un invité développe ses opinions ou son expérience. Identifiez la question posée, puis le point de vue de l'invité. Il y a souvent des hésitations et des reformulations."
+ },
+ {
+  "id": 127,
+  "domain": "comprehension_orale",
+  "front": "Comment se distingue un reportage d'un dialogue en compréhension orale ?",
+  "back": "Le reportage est présenté par un journaliste qui informe sur un événement ou un phénomène, souvent avec des chiffres et des témoignages. Le ton est plus structuré et le vocabulaire plus soutenu que dans une conversation."
+ },
+ {
+  "id": 128,
+  "domain": "comprehension_orale",
+  "front": "Quel type d'information apparaît souvent dans un bulletin météo ou un bulletin d'information radio ?",
+  "back": "Il donne des faits, des lieux et des prévisions : température, vent, pluie. Retenez les contrastes entre régions ou moments. Exemple : « Le matin sera nuageux, mais le soleil reviendra en après-midi. »"
+ },
+ {
+  "id": 129,
+  "domain": "comprehension_orale",
+  "front": "Comment aborder une conférence ou un exposé qui présente un sujet scientifique ou social ?",
+  "back": "Cherchez la thèse du conférencier, ses arguments et ses exemples. Le plan est souvent annoncé au début : « Je vais d'abord parler de... puis de... » Suivez ces repères pour ne pas vous perdre."
+ },
+ {
+  "id": 130,
+  "domain": "comprehension_orale",
+  "front": "Comment reconnaître un document d'instructions en compréhension orale ?",
+  "back": "Les étapes se succèdent avec des mots d'ordre comme d'abord, ensuite, enfin, puis. Écoutez l'ordre exact, car les options changent souvent la séquence. Le verbe est souvent à l'impératif ou à l'infinitif."
+ },
+ {
+  "id": 131,
+  "domain": "comprehension_orale",
+  "front": "Quelle différence y a-t-il entre un dialogue formel et un dialogue informel dans le test ?",
+  "back": "Le dialogue formel utilise vouvoiement, formules de politesse et vocabulaire soigné, par exemple dans une entreprise ou une administration. L'informel utilise tutoiement, expressions familières et phrases plus courtes entre amis ou proches."
+ },
+ {
+  "id": 132,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la structure habituelle d'un message publicitaire entendu à la radio ?",
+  "back": "Il présente un produit, vante ses avantages, puis invite à l'action avec un prix ou un lieu. Le rythme est rapide et les phrases courtes. Méfiez-vous des exagérations qui servent à convaincre."
+ },
+ {
+  "id": 133,
+  "domain": "comprehension_orale",
+  "front": "Comment comprendre une conversation qui se passe dans un contexte professionnel, par exemple une réunion ?",
+  "back": "Repérez le sujet à l'ordre du jour, les rôles de chacun et les décisions prises. Les participants emploient un vocabulaire du travail comme délai, budget, dossier. Notez les noms et les échéances."
+ },
+ {
+  "id": 134,
+  "domain": "comprehension_orale",
+  "front": "Qu'est-ce qui distingue un témoignage d'une explication dans un document oral ?",
+  "back": "Un témoignage raconte une expérience personnelle avec « je » et des émotions. Une explication décrit un phénomène de façon plus générale. Reconnaître le type de discours aide à choisir la bonne option."
+ },
+ {
+  "id": 135,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi des bruits de fond peuvent-ils être présents dans un enregistrement ?",
+  "back": "Ils peuvent imiter une situation réelle comme une rue, un café ou une gare. Ignorez-les et concentrez-vous sur la voix principale."
+ },
+ {
+  "id": 136,
+  "domain": "comprehension_orale",
+  "front": "Comment le débat entre deux personnes d'opinion opposée est-il souvent construit dans le test ?",
+  "back": "Chacun défend un point de vue avec des arguments. La question demande généralement qui pense quoi. Associez bien chaque opinion à la bonne voix, car les distracteurs inversent les positions des deux personnes."
+ },
+ {
+  "id": 137,
+  "domain": "comprehension_orale",
+  "front": "Comment distinguer un fait d'une opinion dans un document oral ?",
+  "back": "Les faits sont vérifiables et neutres : « La ville compte deux millions d'habitants. » Les opinions utilisent « je pense », « à mon avis », « il me semble ». Les options peuvent confondre les deux, restez attentif."
+ },
+ {
+  "id": 138,
+  "domain": "comprehension_orale",
+  "front": "Quelles informations pratiques une annonce de cinéma, de théâtre ou de musée contient-elle en général ?",
+  "back": "Elle indique les horaires, le tarif, le nom du spectacle ou de l'exposition et parfois des conditions comme la réservation. Repérez les chiffres et les jours de la semaine, qui servent souvent aux questions."
+ },
+ {
+  "id": 139,
+  "domain": "comprehension_orale",
+  "front": "Comment prononce-t-on correctement la différence entre le son [u] de « tout » et le son [y] de « tu » ?",
+  "back": "Pour [u], les lèvres sont arrondies et la langue est en arrière. Pour [y], les lèvres restent arrondies mais la langue avance contre les dents du bas. Comparez « roue » et « rue », « dessous » et « dessus »."
+ },
+ {
+  "id": 140,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la différence de sens entre « dessous » et « dessus » à l'oreille ?",
+  "back": "Seul le son de la voyelle change : [u] dans « dessous » et [y] dans « dessus ». Une erreur d'écoute change le sens. Exemple : « Le chat est sous la table » est différent de « sur la table »."
+ },
+ {
+  "id": 141,
+  "domain": "comprehension_orale",
+  "front": "Comment se distinguent les sons [e] et [ɛ] dans « blé » et « bel » ?",
+  "back": "Le [e] est une voyelle fermée, la bouche est peu ouverte. Le [ɛ] est ouvert. Dans certaines prononciations la différence est faible, ce qui rend le futur (« je parlerai ») et le conditionnel (« je parlerais ») proches : appuyez-vous sur le contexte."
+ },
+ {
+  "id": 142,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la différence entre les sons nasals [ɑ̃] « blanc », [ɔ̃] « bon » et [ɛ̃] « bain » ?",
+  "back": "Ces trois voyelles nasales ont des timbres distincts qu'il faut entendre. Comparez « vent, vont, vin » ou « sans, son, sein ». Une confusion peut modifier le sens complet de la phrase entendue."
+ },
+ {
+  "id": 143,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi la différence entre [ʃ] « chat » et [ʒ] « jour » est-elle importante pour l'oral ?",
+  "back": "Le premier est sourd, le second est sonore : on sent vibrer la gorge pour [ʒ]. Des paires comme « chou » et « joue » ou « bouche » et « bouge » changent de sens. L'oreille doit repérer ce voisement."
+ },
+ {
+  "id": 144,
+  "domain": "comprehension_orale",
+  "front": "Comment distinguer les sons [s] et [z] entre deux voyelles, par exemple dans « poisson » et « poison » ?",
+  "back": "Le [s] est sourd et le [z] est sonore. « Poisson » se prononce avec [s], « poison » avec [z]. Ces paires minimales existent souvent à l'oral. Posez la main sur la gorge pour sentir la vibration."
+ },
+ {
+  "id": 145,
+  "domain": "comprehension_orale",
+  "front": "Qu'est-ce que le « e muet » et comment influence-t-il la compréhension d'un enregistrement rapide ?",
+  "back": "Le e muet peut disparaître à l'oral : « je suis » se dit « j'suis » et « petite » se dit « p'tite ». Séparément, le « ne » de négation est souvent omis : « je sais pas ». Il faut s'habituer à entendre des mots raccourcis ou collés, surtout entre amis ou au téléphone."
+ },
+ {
+  "id": 146,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la différence entre [ʁ] dans « rue » et [l] dans « lue » pour l'oreille d'un apprenant ?",
+  "back": "Le [ʁ] français est un son de gorge, souvent difficile à entendre pour les apprenants dont la langue maternelle a un autre r. Exercez-vous avec des paires comme « rire » et « lire » ou « roue » et « loue »."
+ },
+ {
+  "id": 147,
+  "domain": "comprehension_orale",
+  "front": "Comment le rythme du français, par groupes de mots, aide-t-il à comprendre une phrase entendue ?",
+  "back": "En français, l'accent tombe sur la dernière syllabe d'un groupe de mots, et non sur chaque mot. Écoutez ces groupes rythmiques plutôt que des mots isolés : « Elle arrive demain matin » forme deux groupes sonores."
+ },
+ {
+  "id": 148,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la fonction de l'intonation montante à la fin d'une phrase en français ?",
+  "back": "Elle indique souvent une question : « Vous venez ? » La voix monte à la fin. Une voix qui descend marque une affirmation. Cette différence peut être le seul indice entre une demande et une déclaration."
+ },
+ {
+  "id": 149,
+  "domain": "comprehension_orale",
+  "front": "Comment prononce-t-on les terminaisons verbales silencieuses du présent, par exemple « ils parlent » ?",
+  "back": "La terminaison -ent est muette : « il parle » et « ils parlent » sonnent pareil. Seul le contexte ou une liaison indique le pluriel. Cela oblige l'oreille à chercher d'autres indices dans la phrase."
+ },
+ {
+  "id": 150,
+  "domain": "comprehension_orale",
+  "front": "Quelle difficulté posent les sons proches de « dans », « d'en » et « d'un » à l'écoute ?",
+  "back": "« dans un mois » et « d'en bas » commencent par le même son [dɑ̃] ; « d'un » [dœ̃] est proche mais pas identique, et se confond souvent avec [dɛ̃]. Appuyez-vous sur le sens de la phrase, surtout dans un enregistrement rapide."
+ },
+ {
+  "id": 151,
+  "domain": "comprehension_orale",
+  "front": "Comment la prononciation canadienne du français peut-elle surprendre un auditeur habitué au français européen ?",
+  "back": "Certaines voyelles et consonnes diffèrent, par exemple « tu » prononcé presque « tsu » au Québec. Vous pouvez rencontrer des accents variés ; entraînez-vous avec plusieurs accents."
+ },
+ {
+  "id": 152,
+  "domain": "comprehension_orale",
+  "front": "Comment distinguer à l'oral les mots « ses », « ces », « c'est » et « s'est » ?",
+  "back": "Ils sonnent presque pareil. Seule la grammaire de la phrase permet de choisir : « ses » possessif, « ces » démonstratif, « c'est » présentatif, « s'est » verbe pronominal. L'oreille s'appuie sur le contexte."
+ },
+ {
+  "id": 153,
+  "domain": "comprehension_orale",
+  "front": "Qu'est-ce qu'une liaison obligatoire et donnez un exemple courant en français oral.",
+  "back": "C'est la prononciation d'une consonne finale normalement muette devant une voyelle. Exemple : « les amis » se dit [lezami], et « un homme » [œ̃nɔm]. Elle est obligatoire après un article ou un déterminant."
+ },
+ {
+  "id": 154,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi la liaison peut-elle aider à distinguer le singulier du pluriel à l'oral ?",
+  "back": "Quand le nom commence par une voyelle, la liaison révèle le pluriel. Exemple : « un ami » [œ̃nami] contre « des amis » [dezami]. Sans liaison, l'oreille ne saurait pas faire la différence."
+ },
+ {
+  "id": 155,
+  "domain": "comprehension_orale",
+  "front": "Comment se prononce la liaison dans « vous avez » et que change-t-elle à l'écoute ?",
+  "back": "On entend un [z] entre les deux mots : [vuzave]. Un auditeur qui ne connaît pas la liaison risque de ne pas séparer les mots. Elle est obligatoire entre un pronom sujet et le verbe."
+ },
+ {
+  "id": 156,
+  "domain": "comprehension_orale",
+  "front": "Quelle consonne de liaison entend-on dans « un grand arbre » ?",
+  "back": "On entend [t] : « un grand arbre » se dit [œ̃ gʁɑ̃t aʁbʁ]. Le d final de « grand » se prononce comme un t en liaison. D'autres exemples sont « quand il » et « un grand homme »."
+ },
+ {
+  "id": 157,
+  "domain": "comprehension_orale",
+  "front": "Quand fait-on la liaison avec le [z] devant un adjectif placé avant le nom ?",
+  "back": "Elle est obligatoire entre l'adjectif et le nom commençant par une voyelle : « les petits enfants » [lepətizɑ̃fɑ̃], « de beaux arbres » [dəbozaʁbʁ]. Elle marque aussi le pluriel à l'oral."
+ },
+ {
+  "id": 158,
+  "domain": "comprehension_orale",
+  "front": "Dans quel cas la liaison est-elle interdite en français, avec un exemple ?",
+  "back": "Elle est interdite après « et » : « un garçon et une fille » sans [t]. Elle est aussi interdite avant un « h » aspiré (« les héros ») et devant « onze » (« les onze joueurs », sans [z]). Ces cas sont à connaître."
+ },
+ {
+  "id": 159,
+  "domain": "comprehension_orale",
+  "front": "Qu'est-ce qu'un enchaînement et en quoi diffère-t-il d'une liaison ?",
+  "back": "L'enchaînement relie une consonne prononcée à la voyelle suivante sans pause, comme dans « il arrive » [ilaʁiv]. La liaison, elle, fait entendre une consonne normalement muette. Les deux rendent la parole plus fluide."
+ },
+ {
+  "id": 160,
+  "domain": "comprehension_orale",
+  "front": "Comment les liaisons et enchaînements rendent-ils difficile la segmentation des mots à l'écoute ?",
+  "back": "Ils font disparaître la frontière entre les mots : « il y a un an » forme presque un seul bloc sonore. Il faut apprendre à reconnaître les groupes entiers plutôt que de chercher des mots séparés."
+ },
+ {
+  "id": 161,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la liaison dans l'expression « C'est un ami » et comment se prononce-t-elle ?",
+  "back": "Elle se prononce [setœ̃nami] avec une liaison en [t] entre « c'est » et « un », puis en [n] avec « un ami ». Les liaisons se multiplient dans des phrases très courantes comme celle-ci."
+ },
+ {
+  "id": 162,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi la liaison varie-t-elle entre langage soutenu et langage familier ?",
+  "back": "Dans un discours formel, on fait davantage de liaisons facultatives, comme « ils sont arrivés » avec [t]. Dans une conversation familière, on les omet souvent. L'oreille doit s'adapter au registre du locuteur."
+ },
+ {
+  "id": 163,
+  "domain": "comprehension_orale",
+  "front": "Comment identifier la liaison dans « dix heures » et « dix personnes » à l'oral ?",
+  "back": "Devant une voyelle, « dix » se prononce [diz] : « dix heures » [dizœʁ]. Devant une consonne, on entend [di] : « dix personnes ». Cette variation est fréquente avec les nombres, donc très utile à reconnaître."
+ },
+ {
+  "id": 164,
+  "domain": "comprehension_orale",
+  "front": "Quelle liaison entend-on dans la phrase « Ils ont des amis » et pourquoi est-elle importante ?",
+  "back": "On entend [z] deux fois : « ils ont » et « des amis ». Ces liaisons signalent le pluriel du sujet et du nom. Elles aident à distinguer « ils ont » de « il a » à l'oreille."
+ },
+ {
+  "id": 165,
+  "domain": "comprehension_orale",
+  "front": "Quelle liaison faut-il entendre dans « en un an » et « en Italie » ?",
+  "back": "Dans « en un an », on entend [n] : [ɑ̃nœ̃nɑ̃]. Dans « en Italie », la liaison se fait aussi [ɑ̃nitali]. Le mot « en » est souvent suivi d'un [n] devant une voyelle, ce qui change l'écoute."
+ },
+ {
+  "id": 166,
+  "domain": "comprehension_orale",
+  "front": "Qu'est-ce que le registre de langue familier et quels indices le signalent à l'oral ?",
+  "back": "Il apparaît dans les conversations entre proches : mots comme « bouquin », « boulot », « truc », phrases raccourcies, tutoiement. Exemple : « T'as vu le film ? » À l'écoute, il faut en connaître le vocabulaire."
+ },
+ {
+  "id": 167,
+  "domain": "comprehension_orale",
+  "front": "Quelles caractéristiques définissent le registre courant dans une conversation du test ?",
+  "back": "C'est le registre neutre utilisé avec des collègues ou des inconnus : vocabulaire standard, phrases complètes, politesse simple. Exemple : « Est-ce que vous pouvez m'indiquer où se trouve la gare ? » Beaucoup de documents l'emploient."
+ },
+ {
+  "id": 168,
+  "domain": "comprehension_orale",
+  "front": "Comment reconnaît-on le registre soutenu à l'oral, par exemple dans une conférence ?",
+  "back": "Il utilise un vocabulaire riche et précis, des phrases longues et un subjonctif correct. Exemple : « Il convient que nous examinions cette hypothèse. » Il est fréquent dans les discours officiels et les exposés."
+ },
+ {
+  "id": 169,
+  "domain": "comprehension_orale",
+  "front": "Que signifie « bagnole » et à quel registre appartient-elle ?",
+  "back": "C'est un mot familier pour « voiture ». Dans un registre courant on dirait « voiture » et dans un registre soutenu « automobile ». Connaître ces équivalents aide à comprendre une conversation entre amis."
+ },
+ {
+  "id": 170,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la différence entre « Tu as faim ? » et « Avez-vous faim ? » du point de vue du registre ?",
+  "back": "La première phrase est familière avec le tutoiement, la seconde est polie avec le vouvoiement et l'inversion. Le registre indique la relation entre les personnes : amis ou inconnus, collègues ou supérieur."
+ },
+ {
+  "id": 171,
+  "domain": "comprehension_orale",
+  "front": "Que fait la négation orale « j'sais pas » par rapport à « je ne sais pas » ?",
+  "back": "À l'oral familier, on supprime « ne » et on contracte : « j'sais pas », « t'as pas ». À l'écoute, il faut reconnaître la négation même quand « ne » est absent, car le sens reste négatif."
+ },
+ {
+  "id": 172,
+  "domain": "comprehension_orale",
+  "front": "Qu'est-ce que le verlan et pourquoi peut-il apparaître dans une conversation entendue ?",
+  "back": "Le verlan inverse les syllabes d'un mot : « femme » devient « meuf », « fête » devient « teuf ». Il se rencontre dans le langage jeune et très informel. Quelques mots y sont devenus courants."
+ },
+ {
+  "id": 173,
+  "domain": "comprehension_orale",
+  "front": "Comment reconnaît-on une formule de politesse formelle à l'écoute d'un dialogue professionnel ?",
+  "back": "Elle comporte des expressions comme « Je vous prie de bien vouloir », « Je me permets de vous contacter » ou « Veuillez patienter ». Elles signalent un échange respectueux avec un supérieur ou un client."
+ },
+ {
+  "id": 174,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi l'expression « bosser » est-elle à connaître pour la compréhension orale ?",
+  "back": "C'est un verbe familier signifiant « travailler ». On l'entend souvent dans les conversations : « Je bosse demain. » Le registre courant utiliserait « travailler » et il faut associer les deux formes."
+ },
+ {
+  "id": 175,
+  "domain": "comprehension_orale",
+  "front": "Quelle différence de registre existe entre « enfant », « gamin » et « môme » ?",
+  "back": "« Enfant » est neutre et courant, « gamin » est familier, « môme » est très familier. Les trois désignent un jeune. Il faut les reconnaître, car les enregistrements imitent la vraie vie."
+ },
+ {
+  "id": 176,
+  "domain": "comprehension_orale",
+  "front": "Comment le registre influence-t-il le choix entre « on » et « nous » à l'oral ?",
+  "back": "À l'oral courant et familier, « on » remplace souvent « nous » : « On part demain » veut dire « Nous partons demain ». « Nous » reste plus soutenu et plus fréquent à l'écrit ou dans un discours."
+ },
+ {
+  "id": 177,
+  "domain": "comprehension_orale",
+  "front": "Que signifie « ça roule » dans une conversation entre amis ?",
+  "back": "Cette expression familière veut dire « tout va bien » ou « c'est d'accord ». Exemple : « Alors, ça roule ? » est une façon de demander des nouvelles. Elle appartient clairement au registre familier."
+ },
+ {
+  "id": 178,
+  "domain": "comprehension_orale",
+  "front": "Quelle expression canadienne courante peut apparaître dans un enregistrement, par exemple « magasiner » ?",
+  "back": "« Magasiner » signifie faire des achats, surtout au Québec ; « faire l'épicerie » signifie faire les courses alimentaires. Connaître quelques canadianismes aide à mieux comprendre les voix canadiennes."
+ },
+ {
+  "id": 179,
+  "domain": "comprehension_orale",
+  "front": "Comment se manifeste la politesse dans une demande formulée au conditionnel ?",
+  "back": "Le conditionnel adoucit la demande : « Pourriez-vous répéter ? » est plus poli que « Pouvez-vous répéter ? ». À l'oral, ce mode signale la courtoisie et se rencontre dans les échanges de service."
+ },
+ {
+  "id": 180,
+  "domain": "comprehension_orale",
+  "front": "Quelle est la tâche 1 de l'expression orale et combien de temps dure-t-elle ?",
+  "back": "C'est un entretien dirigé d'environ deux minutes, sans préparation. L'examinateur pose des questions sur vous, votre vie, vos projets. Il faut répondre naturellement avec des phrases complètes et un vocabulaire personnel."
+ },
+ {
+  "id": 181,
+  "domain": "comprehension_orale",
+  "front": "Comment se préparer à répondre à des questions personnelles dans la tâche 1 sans préparation ?",
+  "back": "Révisez à l'avance des thèmes courants : présentation, famille, travail, études, loisirs, projets. Préparez des phrases types sans les réciter par cœur. Exemple : « Je m'appelle Ana, je viens du Maroc et je suis ingénieure. »"
+ },
+ {
+  "id": 182,
+  "domain": "comprehension_orale",
+  "front": "Quelle erreur éviter dans la tâche 1 quand on répond à l'examinateur ?",
+  "back": "Évitez les réponses d'un seul mot comme « oui » ou « non ». Développez avec une raison ou un exemple. Au lieu de « J'aime lire », dites « J'aime lire des romans policiers, car ils me détendent après le travail »."
+ },
+ {
+  "id": 183,
+  "domain": "comprehension_orale",
+  "front": "Combien de temps dure la tâche 2 de l'expression orale et quelle préparation est prévue ?",
+  "back": "La tâche 2 dure environ 5 minutes 30 avec 2 minutes de préparation. Vous recevez une situation et jouez un rôle dans une interaction avec l'examinateur. Utilisez bien les 2 minutes pour organiser vos idées."
+ },
+ {
+  "id": 184,
+  "domain": "comprehension_orale",
+  "front": "En quoi consiste la tâche 2 en général : exercice en interaction ?",
+  "back": "Il s'agit d'un jeu de rôle où vous devez obtenir des informations ou résoudre un problème avec l'examinateur. Posez des questions, reformulez, demandez des précisions. Exemple : s'informer sur un cours ou réserver un service."
+ },
+ {
+  "id": 185,
+  "domain": "comprehension_orale",
+  "front": "Comment utiliser efficacement les 2 minutes de préparation de la tâche 2 ?",
+  "back": "Lisez attentivement la consigne, notez trois ou quatre questions clés et prévoyez une formule d'ouverture. N'écrivez pas de phrases complètes, seulement des mots repères. Ainsi vous resterez spontané pendant l'échange."
+ },
+ {
+  "id": 186,
+  "domain": "comprehension_orale",
+  "front": "Quelles formules sont utiles pour poser des questions polies dans la tâche 2 ?",
+  "back": "Employez « Pourriez-vous me dire... ? », « Je voudrais savoir si... » ou « Est-il possible de... ? ». Elles montrent de la courtoisie et une bonne maîtrise du registre. Variez-les pour éviter la répétition."
+ },
+ {
+  "id": 187,
+  "domain": "comprehension_orale",
+  "front": "Comment réagir si on ne comprend pas la question de l'examinateur dans la tâche 2 ?",
+  "back": "Demandez poliment de répéter ou de reformuler : « Pardon, pourriez-vous répéter, s'il vous plaît ? » ou « Que voulez-vous dire par... ? » Cela fait partie d'une vraie communication."
+ },
+ {
+  "id": 188,
+  "domain": "comprehension_orale",
+  "front": "Combien de temps dure la tâche 3 de l'expression orale et en quoi consiste-t-elle ?",
+  "back": "La tâche 3 dure environ 4 minutes 30. Vous exprimez un point de vue sur un sujet de société, vous argumentez et vous défendez votre opinion. Elle évalue la capacité à structurer un discours plus complexe."
+ },
+ {
+  "id": 189,
+  "domain": "comprehension_orale",
+  "front": "Comment structurer une réponse argumentée dans la tâche 3 ?",
+  "back": "Annoncez votre position, donnez deux arguments avec des exemples, ajoutez une nuance, puis concluez. Exemple : « Selon moi, le télétravail est avantageux, d'abord parce que..., ensuite... » Une structure claire aide l'auditeur."
+ },
+ {
+  "id": 190,
+  "domain": "comprehension_orale",
+  "front": "Quels connecteurs logiques sont utiles pour argumenter oralement dans la tâche 3 ?",
+  "back": "Utilisez « d'abord », « en outre », « cependant », « par conséquent », « en conclusion ». Ils organisent vos idées et rendent votre discours cohérent. Variez-les pour montrer un vocabulaire riche."
+ },
+ {
+  "id": 191,
+  "domain": "comprehension_orale",
+  "front": "Comment exprimer son opinion de manière variée dans la tâche 3 de l'oral ?",
+  "back": "Alternez « à mon avis », « je pense que », « il me semble que », « personnellement, je trouve que ». Évitez de répéter toujours la même expression. Une formulation variée donne un meilleur niveau de langue."
+ },
+ {
+  "id": 192,
+  "domain": "comprehension_orale",
+  "front": "Comment gérer le temps de parole dans la tâche 3 pour éviter de s'arrêter trop tôt ?",
+  "back": "Prévoyez un plan de deux arguments développés chacun avec un exemple concret, plus une nuance, tiré de votre expérience ou de l'actualité. Si vous manquez d'idées, reformulez votre position plutôt que de rester silencieux."
+ },
+ {
+  "id": 193,
+  "domain": "comprehension_orale",
+  "front": "Que faire si l'on cherche un mot pendant l'épreuve d'expression orale ?",
+  "back": "Contournez la difficulté en utilisant un synonyme ou une explication : « c'est une chose qui sert à... ». Ne vous arrêtez pas. Utilisez des marqueurs comme « comment dire » pour garder le fil et continuer à parler."
+ },
+ {
+  "id": 194,
+  "domain": "comprehension_orale",
+  "front": "Quels critères les examinateurs observent-ils en expression orale, sans promettre de barème exact ?",
+  "back": "Les critères officiels précis ne sont pas détaillés ici ; travaillez la communication, le vocabulaire, la grammaire, la prononciation et la cohérence. Le score va de 0 à 20 puis il est converti en niveau NCLC ou CLB."
+ },
+ {
+  "id": 195,
+  "domain": "comprehension_orale",
+  "front": "Pourquoi est-il important de parler avec une voix claire et un rythme régulier à l'oral ?",
+  "back": "Une voix posée et audible facilite la compréhension par l'examinateur. Un débit trop rapide ou murmuré cache vos compétences. Respirez, articulez et faites de petites pauses naturelles entre les idées."
+ },
+ {
+  "id": 196,
+  "domain": "comprehension_orale",
+  "front": "Comment éviter de réciter un texte appris par cœur lors de l'épreuve orale ?",
+  "back": "Retenez des structures et des idées, pas des phrases entières. Un texte récité sonne artificiel et peut ne pas répondre à la question posée. Adaptez toujours votre réponse à la consigne réellement entendue."
+ },
+ {
+  "id": 197,
+  "domain": "comprehension_orale",
+  "front": "Quel type de situation de jeu de rôle peut-on rencontrer dans la tâche 2 ?",
+  "back": "Vous pouvez devoir renseigner un client, réserver un voyage, vous plaindre d'un service ou demander des informations sur un logement. Entraînez-vous avec des scénarios de la vie quotidienne en plusieurs registres."
+ },
+ {
+  "id": 198,
+  "domain": "comprehension_orale",
+  "front": "Que faut-il montrer en tâche 3 si l'examinateur pose une question ou nuance votre opinion ?",
+  "back": "Restez calme, reconnaissez le point de vue de l'autre puis nuancez : « Je comprends votre position, cependant... » Montrer une capacité d'échange et de nuance est utile."
+ },
+ {
+  "id": 199,
+  "domain": "comprehension_orale",
+  "front": "Combien de tâches comporte l'expression orale du TCF Canada et quelle est la durée totale ?",
+  "back": "Elle comporte trois tâches pour une durée totale d'environ 12 minutes : l'entretien dirigé, l'exercice en interaction puis l'expression d'un point de vue. Chaque tâche demande des compétences différentes."
+ },
+ {
+  "id": 200,
+  "domain": "comprehension_orale",
+  "front": "Comment s'entraîner seul à l'expression orale avant le test pour progresser régulièrement ?",
+  "back": "Enregistrez-vous en répondant à des sujets variés, réécoutez-vous et notez les erreurs de prononciation ou de grammaire. Chronométrez-vous selon la durée de chaque tâche. Répétez l'exercice plusieurs fois par semaine."
+ },
+ {
+  "id": 201,
+  "domain": "comprehension_ecrite",
+  "front": "Que faut-il faire en premier face à un texte de la compréhension écrite du TCF Canada ?",
+  "back": "Lisez d'abord la question et les quatre options, puis parcourez le texte. Vous savez ainsi ce que vous cherchez. Exemple : repérer la date ou la raison demandée avant de lire chaque paragraphe en détail."
+ },
+ {
+  "id": 202,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il gérer son temps dès le début de l'épreuve de compréhension écrite ?",
+  "back": "L'épreuve compte 39 questions en 60 minutes, soit environ une minute et demie par question. Fixez un repère régulier, par exemple dix questions toutes les quinze minutes, pour ne pas bâcler la fin."
+ },
+ {
+  "id": 203,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire quand une question de lecture semble trop difficile ?",
+  "back": "Passez à la suivante, notez mentalement la question et revenez-y s'il reste du temps. Les questions n'ont pas toutes la même difficulté, et une question bloquée ne doit pas voler le temps des autres."
+ },
+ {
+  "id": 204,
+  "domain": "comprehension_ecrite",
+  "front": "Faut-il répondre à toutes les questions du TCF Canada, même sans certitude ?",
+  "back": "Oui. Il vaut mieux répondre à toutes les questions : après avoir éliminé les options impossibles, choisissez la plus probable plutôt que de laisser une case vide."
+ },
+ {
+  "id": 205,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce que la lecture en diagonale (ou survol) d'un texte ?",
+  "back": "C'est une lecture rapide qui repère le titre, les intertitres, les premières phrases des paragraphes et les mots clés. Elle donne l'idée générale du texte avant de chercher un détail précis."
+ },
+ {
+  "id": 206,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi sert le balayage (scanning) en compréhension écrite ?",
+  "back": "Le balayage consiste à chercher un mot, un chiffre ou un nom propre précis sans tout lire. Il convient aux questions de détail, par exemple : « Quel jour a lieu la réunion ? »."
+ },
+ {
+  "id": 207,
+  "domain": "comprehension_ecrite",
+  "front": "Comment utiliser le titre et le chapeau d'un article pour comprendre le texte ?",
+  "back": "Le titre annonce le sujet et le chapeau résume l'essentiel en deux ou trois lignes. Lus ensemble, ils permettent de formuler une hypothèse sur le contenu avant même de lire le corps de l'article."
+ },
+ {
+  "id": 208,
+  "domain": "comprehension_ecrite",
+  "front": "Comment la structure en paragraphes aide-t-elle à retrouver une information ?",
+  "back": "Chaque paragraphe développe souvent une seule idée, annoncée par sa première phrase. Pour une question précise, repérez le bon paragraphe grâce à ces phrases d'ouverture, puis lisez seulement celui-ci."
+ },
+ {
+  "id": 209,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi les mots de liaison sont-ils des repères précieux en lecture ?",
+  "back": "Des mots comme « cependant », « donc » ou « en effet » montrent la logique du texte : opposition, conséquence, explication. Les repérer aide à suivre le raisonnement et à saisir la position de l'auteur."
+ },
+ {
+  "id": 210,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire quand on rencontre un mot inconnu dans un texte du TCF ?",
+  "back": "N'arrêtez pas la lecture. Déduisez le sens grâce au contexte, à la famille de mots ou au préfixe. Exemple : « malheureusement » contient « heureux » avec un sens opposé grâce au préfixe « mal »."
+ },
+ {
+  "id": 211,
+  "domain": "comprehension_ecrite",
+  "front": "Comment la famille de mots aide-t-elle à comprendre un mot nouveau ?",
+  "back": "Un mot inconnu ressemble souvent à un mot connu de la même famille. Si vous connaissez « construire », vous pouvez deviner « reconstruction » ou « constructeur » en observant le radical et le suffixe."
+ },
+ {
+  "id": 212,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il éviter de traduire chaque phrase mot à mot ?",
+  "back": "La traduction mot à mot ralentit la lecture et fausse le sens des expressions. Il vaut mieux comprendre le message d'un paragraphe en entier, directement en français, pour avancer à bon rythme."
+ },
+ {
+  "id": 213,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie repérer les mots clés d'une question ?",
+  "back": "Ce sont les mots porteurs de sens : un nom, un verbe, une date, une négation. Soulignez-les mentalement dans la question, puis cherchez-les ou leurs synonymes dans le texte."
+ },
+ {
+  "id": 214,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi un synonyme dans le texte doit-il alerter le candidat ?",
+  "back": "Les questions reformulent souvent le texte avec d'autres mots. Si le texte dit « acheter » et l'option dit « se procurer », il s'agit du même sens. Ne cherchez pas toujours les mots identiques."
+ },
+ {
+  "id": 215,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi une option qui reprend exactement les mots du texte peut-elle être un piège ?",
+  "back": "Elle peut reprendre les termes du texte mais en changer le sens, par exemple en inversant une cause et sa conséquence. Vérifiez toujours que l'idée complète correspond, pas seulement les mots."
+ },
+ {
+  "id": 216,
+  "domain": "comprehension_ecrite",
+  "front": "Comment procéder par élimination pour répondre à une question ?",
+  "back": "Barrez d'abord les options clairement fausses ou absentes du texte, puis comparez celles qui restent avec le passage concerné. Cette méthode augmente vos chances même quand le doute persiste."
+ },
+ {
+  "id": 217,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il se méfier des mots absolus comme « toujours », « jamais » ou « tous » ?",
+  "back": "Ces mots généralisent et sont rarement exacts dans un texte nuancé. Une option contenant « jamais » est souvent fausse si le texte parle de « rarement » ou de « parfois »."
+ },
+ {
+  "id": 218,
+  "domain": "comprehension_ecrite",
+  "front": "Comment lire une consigne ou une question négative, comme « Quelle information n'est PAS donnée » ?",
+  "back": "Reformulez-la : trois options sont dans le texte et une seule est absente ou contredite. Vérifiez chaque option une à une, et cherchez l'intruse plutôt que la bonne information."
+ },
+ {
+  "id": 219,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire pour garder sa concentration sur toute l'épreuve de 60 minutes ?",
+  "back": "Gardez un rythme régulier, respirez et évitez de relire sans cesse. Entraînez-vous à lire des textes variés en conditions réelles, avec un minuteur, pour développer l'endurance de lecture."
+ },
+ {
+  "id": 220,
+  "domain": "comprehension_ecrite",
+  "front": "Comment un entraînement quotidien améliore-t-il la lecture en français ?",
+  "back": "Lire chaque jour un article, une annonce ou un courriel, puis résumer l'idée principale en une phrase, développe la vitesse et la compréhension. Variez les sources : presse, sites officiels, courriels."
+ },
+ {
+  "id": 221,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre lire pour l'idée générale et lire pour un détail ?",
+  "back": "L'idée générale demande un survol du titre, des débuts de paragraphes et de la conclusion. Le détail demande un balayage ciblé. Identifiez le type de question avant de choisir votre stratégie."
+ },
+ {
+  "id": 222,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi relire la phrase avant et après la réponse trouvée ?",
+  "back": "Le contexte immédiat peut nuancer ou contredire un passage isolé. Une phrase qui semble confirmer une option peut être suivie de « mais », qui change tout. Vérifiez toujours l'entourage du passage."
+ },
+ {
+  "id": 223,
+  "domain": "comprehension_ecrite",
+  "front": "Comment les chiffres et les dates peuvent-ils servir de repères ?",
+  "back": "Ils se repèrent vite à l'œil dans un texte dense. Pour une question sur une période, une quantité ou une date, cherchez d'abord les nombres, puis lisez la phrase qui les entoure."
+ },
+ {
+  "id": 224,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire s'il reste du temps à la fin de l'épreuve de lecture ?",
+  "back": "Revenez aux questions laissées de côté et aux réponses dont vous doutez. Évitez de changer une réponse sans raison précise : votre première impression est souvent juste si elle repose sur le texte."
+ },
+ {
+  "id": 225,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi la ponctuation fournit-elle des indices de lecture ?",
+  "back": "Les deux-points annoncent une explication ou une liste, les guillemets signalent une citation ou un mot particulier, les points de suspension laissent une idée en suspens. Ils guident l'interprétation du texte."
+ },
+ {
+  "id": 226,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il comprendre la question avant d'examiner les options ?",
+  "back": "Les chapitres conseillent de lire la question et les options avant le texte pour savoir ce que l'on cherche. Mais ne choisissez pas une option avant d'avoir localisé le passage : formulez d'abord votre propre réponse d'après le texte, puis comparez avec les options pour éviter les pièges."
+ },
+ {
+  "id": 227,
+  "domain": "comprehension_ecrite",
+  "front": "Quels types de documents trouve-t-on dans la compréhension écrite du TCF Canada ?",
+  "back": "On y rencontre des annonces, des courriels, des lettres, des affiches, des articles de presse et des textes argumentatifs. Reconnaître le type de document aide à prévoir sa structure et son but."
+ },
+ {
+  "id": 228,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaît-on un texte informatif ?",
+  "back": "Un texte informatif présente des faits de manière neutre : chiffres, dates, explications. L'auteur n'y exprime pas d'opinion forte. Exemple : un article qui décrit l'ouverture d'une nouvelle ligne de métro."
+ },
+ {
+  "id": 229,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le but d'un texte injonctif ?",
+  "back": "Un texte injonctif donne des instructions ou des consignes à suivre, avec des verbes à l'impératif ou à l'infinitif. Exemple : une notice de montage ou un règlement : « Ne laissez pas les bagages sans surveillance »."
+ },
+ {
+  "id": 230,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distinguer un texte narratif d'un texte descriptif ?",
+  "back": "Le texte narratif raconte une suite d'événements dans le temps, avec des verbes d'action. Le texte descriptif présente un lieu, une personne ou un objet, avec des adjectifs. Exemple : un récit de voyage contre la description d'une ville."
+ },
+ {
+  "id": 231,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles marques révèlent un courriel formel ?",
+  "back": "Une formule d'appel comme « Madame, Monsieur », le vouvoiement, un vocabulaire soutenu et une formule de politesse finale. Exemple : « Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées »."
+ },
+ {
+  "id": 232,
+  "domain": "comprehension_ecrite",
+  "front": "En quoi un courriel amical diffère-t-il d'un courriel officiel ?",
+  "back": "Le courriel amical utilise le tutoiement, un ton familier et des formules brèves comme « Salut » ou « À bientôt ». Le courriel officiel garde le vouvoiement et un ton respectueux et structuré."
+ },
+ {
+  "id": 233,
+  "domain": "comprehension_ecrite",
+  "front": "Que cherche-t-on à comprendre dans une annonce ou une affiche ?",
+  "back": "On cherche qui, quoi, quand, où et comment : la nature de l'offre, la date, le lieu, le prix et les conditions. Les petits caractères contiennent souvent une restriction importante, à lire attentivement."
+ },
+ {
+  "id": 234,
+  "domain": "comprehension_ecrite",
+  "front": "Comment lire un article de presse efficacement ?",
+  "back": "Le titre et le chapeau donnent l'essentiel. Les premiers paragraphes répondent aux questions principales, et les derniers apportent des détails. Cette structure en « pyramide inversée » permet de gagner du temps."
+ },
+ {
+  "id": 235,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le registre d'un texte administratif ?",
+  "back": "Le registre est soutenu, précis et impersonnel. On y trouve des formules comme « il est rappelé que » ou « conformément à ». Il s'agit de communiquer des règles ou des décisions sans émotion."
+ },
+ {
+  "id": 236,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce que le sens implicite d'un texte ?",
+  "back": "C'est ce que le texte suggère sans le dire directement. Le lecteur le comprend grâce au contexte, au ton ou aux sous-entendus. Exemple : « Il est déjà midi ! » peut sous-entendre un reproche sur un retard."
+ },
+ {
+  "id": 237,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'un sous-entendu dans un texte écrit en français ?",
+  "back": "Un sous-entendu est une idée que l'auteur laisse deviner sans l'écrire. Exemple : « Votre dossier est encore sur mon bureau » suggère que la réponse tarde, sans formuler directement de critique."
+ },
+ {
+  "id": 238,
+  "domain": "comprehension_ecrite",
+  "front": "Comment repérer l'ironie dans un texte ?",
+  "back": "L'ironie dit le contraire de ce qu'elle pense, pour se moquer. Des indices : exagération, contraste avec la situation, ponctuation expressive. Exemple : « Quelle belle journée ! » en pleine tempête."
+ },
+ {
+  "id": 239,
+  "domain": "comprehension_ecrite",
+  "front": "Que révèle le ton d'un texte sur l'intention de l'auteur ?",
+  "back": "Le ton (humoristique, critique, neutre, enthousiaste) reflète l'attitude de l'auteur. Un ton enthousiaste cherche à convaincre ou à séduire, un ton neutre à informer, un ton critique à dénoncer."
+ },
+ {
+  "id": 240,
+  "domain": "comprehension_ecrite",
+  "front": "Comment le vocabulaire laisse-t-il percevoir l'opinion de l'auteur ?",
+  "back": "Les mots mélioratifs (« remarquable », « efficace ») montrent une opinion favorable, les mots péjoratifs (« médiocre », « catastrophique ») une opinion négative. Le choix du mot trahit le jugement."
+ },
+ {
+  "id": 241,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi sert la mise en forme d'un document (gras, titres, listes) ?",
+  "back": "Elle hiérarchise l'information. Le gras signale l'essentiel, les listes rendent les étapes claires, les titres annoncent les parties. Elle aide à repérer vite ce qui répond à la question."
+ },
+ {
+  "id": 242,
+  "domain": "comprehension_ecrite",
+  "front": "Comment lire un tableau ou un horaire dans un document du TCF ?",
+  "back": "Repérez d'abord les en-têtes de colonnes et de lignes, puis croisez-les pour trouver la case voulue. Faites attention aux unités, aux dates et aux notes sous le tableau qui peuvent modifier l'information."
+ },
+ {
+  "id": 243,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifient les notes en bas ou les astérisques d'un document ?",
+  "back": "Elles apportent une précision ou une exception à l'information principale. Exemple : « Entrée gratuite* » avec « *pour les moins de 12 ans » change la réponse à une question sur la gratuité."
+ },
+ {
+  "id": 244,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il repérer le destinataire d'un document ?",
+  "back": "Le destinataire (client, voisin, employé) détermine le ton et le contenu. Un avis adressé aux locataires ne s'applique pas aux visiteurs. Savoir à qui s'adresse le texte évite des contresens."
+ },
+ {
+  "id": 245,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaître l'objectif d'un courriel professionnel ?",
+  "back": "Il se trouve souvent dans l'objet ou la première phrase : demander, informer, confirmer ou se plaindre. Exemple : « Je vous écris afin de confirmer notre rendez-vous » annonce une confirmation."
+ },
+ {
+  "id": 246,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « l'idée principale » d'un texte ?",
+  "back": "C'est le message central que l'auteur veut transmettre, sur lequel tout le texte s'appuie. Les exemples et les détails la soutiennent. On la retrouve souvent dans l'introduction ou la conclusion."
+ },
+ {
+  "id": 247,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distinguer une idée principale d'un détail ?",
+  "back": "L'idée principale résume le texte entier, alors qu'un détail illustre un seul point. Si on retire un détail, le texte garde son sens. Si on retire l'idée principale, le texte perd sa cohérence."
+ },
+ {
+  "id": 248,
+  "domain": "comprehension_ecrite",
+  "front": "Comment un texte peut-il exprimer une restriction sans la dire clairement ?",
+  "back": "Par des expressions comme « sous réserve de », « dans la limite des places disponibles » ou « à condition que ». Ces formules limitent l'offre, et les questions testent souvent leur compréhension."
+ },
+ {
+  "id": 249,
+  "domain": "comprehension_ecrite",
+  "front": "Que révèle l'emploi du conditionnel dans un texte ?",
+  "back": "Le conditionnel exprime une hypothèse, une information non confirmée ou une politesse. Dans la presse, « le ministre aurait démissionné » indique une information qui n'est pas vérifiée."
+ },
+ {
+  "id": 250,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi les temps des verbes aident-ils à situer l'information ?",
+  "back": "Le passé renvoie à ce qui est terminé, le présent à ce qui est actuel, le futur à ce qui est prévu. Repérer le temps verbal évite de confondre un fait passé avec un projet à venir."
+ },
+ {
+  "id": 251,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle différence y a-t-il entre un fait et une opinion dans un texte ?",
+  "back": "Un fait peut être vérifié : « La ville compte 2 millions d'habitants ». Une opinion exprime un jugement personnel : « La ville est trop bruyante ». Les questions demandent parfois de les distinguer."
+ },
+ {
+  "id": 252,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'un texte argumentatif et quel est son but ?",
+  "back": "C'est un texte où l'auteur défend un point de vue pour convaincre le lecteur, en s'appuyant sur des arguments et des exemples. Exemple : un éditorial qui plaide pour plus de transports en commun."
+ },
+ {
+  "id": 253,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce que la thèse d'un texte argumentatif ?",
+  "back": "La thèse est l'opinion principale que l'auteur défend. Elle apparaît souvent dans l'introduction ou la conclusion. Exemple : « Le télétravail améliore la qualité de vie des employés »."
+ },
+ {
+  "id": 254,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'un argument dans un texte qui défend une opinion ?",
+  "back": "Un argument est une raison avancée pour soutenir la thèse. Exemple : pour défendre le vélo en ville, on peut avancer qu'il réduit la pollution et les embouteillages. Chaque argument répond à la question « pourquoi ? »."
+ },
+ {
+  "id": 255,
+  "domain": "comprehension_ecrite",
+  "front": "Quel rôle joue un exemple dans l'argumentation ?",
+  "back": "L'exemple illustre un argument par un cas concret, un chiffre ou un témoignage. Il rend l'idée plus crédible et plus claire. Exemple : citer une ville où le tramway a réduit la circulation."
+ },
+ {
+  "id": 256,
+  "domain": "comprehension_ecrite",
+  "front": "Comment repérer la structure d'un texte argumentatif ?",
+  "back": "On y trouve une introduction qui pose le problème, un développement qui enchaîne arguments et exemples, puis une conclusion qui rappelle la thèse. Les paragraphes sont reliés par des mots de liaison."
+ },
+ {
+  "id": 257,
+  "domain": "comprehension_ecrite",
+  "front": "Quels connecteurs introduisent un argument ?",
+  "back": "Des mots comme « d'abord », « en outre », « de plus », « par ailleurs » ou « en effet » ajoutent un argument. Ils signalent qu'une nouvelle raison va soutenir la thèse de l'auteur."
+ },
+ {
+  "id": 258,
+  "domain": "comprehension_ecrite",
+  "front": "Quels connecteurs marquent une opposition ?",
+  "back": "« Mais », « cependant », « pourtant », « toutefois » et « en revanche » introduisent une idée contraire. Ils signalent souvent un changement de direction que les questions du TCF aiment tester."
+ },
+ {
+  "id": 259,
+  "domain": "comprehension_ecrite",
+  "front": "Quels connecteurs expriment la conséquence ?",
+  "back": "« Donc », « par conséquent », « c'est pourquoi », « ainsi » et « de ce fait » présentent le résultat d'une cause. Exemple : « Les prix ont augmenté, c'est pourquoi les ventes ont baissé »."
+ },
+ {
+  "id": 260,
+  "domain": "comprehension_ecrite",
+  "front": "Quels connecteurs expriment la cause ?",
+  "back": "« Parce que », « car », « puisque », « en raison de » et « grâce à » indiquent la raison d'un fait. Exemple : « La route est fermée en raison des travaux »."
+ },
+ {
+  "id": 261,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le rôle du connecteur « certes... mais » ?",
+  "back": "Il concède un point à l'adversaire avant de le réfuter. Exemple : « Certes, la voiture est pratique, mais elle pollue ». L'auteur reconnaît un argument opposé pour mieux défendre sa thèse."
+ },
+ {
+  "id": 262,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'un contre-argument dans un texte argumentatif ?",
+  "back": "C'est un argument qui va contre la thèse de l'auteur. Un bon texte le présente puis le réfute. Exemple : « On dit que le télétravail isole, mais les outils numériques maintiennent le contact »."
+ },
+ {
+  "id": 263,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce que la concession dans un texte argumentatif ?",
+  "back": "L'auteur admet que l'idée adverse a une part de vérité, puis maintient sa position. La concession rend le texte plus nuancé et plus crédible aux yeux du lecteur."
+ },
+ {
+  "id": 264,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaître la position de l'auteur quand il cite plusieurs points de vue ?",
+  "back": "Cherchez les marques de jugement : adjectifs valorisants ou négatifs, connecteurs d'opposition, formules comme « à mon avis ». L'auteur n'adopte pas forcément le point de vue qu'il rapporte."
+ },
+ {
+  "id": 265,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il distinguer l'opinion de l'auteur de celle qu'il rapporte ?",
+  "back": "Un texte cite souvent des opinions d'autrui : « Selon certains, le projet est inutile ». Ce n'est pas la position de l'auteur. Les questions demandent parfois qui pense quoi."
+ },
+ {
+  "id": 266,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie l'expression « selon les experts » dans un texte ?",
+  "back": "Elle attribue l'information à une source extérieure et non à l'auteur. Elle donne du poids à l'argument tout en marquant une distance. Les questions testent souvent cette attribution."
+ },
+ {
+  "id": 267,
+  "domain": "comprehension_ecrite",
+  "front": "Comment la conclusion d'un texte argumentatif se présente-t-elle ?",
+  "back": "Elle reprend la thèse avec d'autres mots, résume les arguments clés et peut ouvrir sur une perspective. Des mots comme « en somme » ou « en définitive » l'introduisent souvent."
+ },
+ {
+  "id": 268,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'un argument d'autorité dans un texte argumentatif ?",
+  "back": "C'est un argument qui s'appuie sur l'avis d'un expert ou d'une institution. Exemple : « D'après l'Organisation mondiale de la santé, l'exercice quotidien réduit les risques ». Il renforce la crédibilité du propos."
+ },
+ {
+  "id": 269,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'un argument chiffré dans un texte argumentatif ?",
+  "back": "C'est un argument appuyé sur des statistiques ou des données précises. Il donne un aspect objectif au texte. Exemple : « La consommation d'eau a baissé de 15 % en cinq ans »."
+ },
+ {
+  "id": 270,
+  "domain": "comprehension_ecrite",
+  "front": "Comment un auteur utilise-t-il la question rhétorique ?",
+  "back": "Il pose une question dont la réponse est évidente pour orienter le lecteur. Exemple : « Peut-on rester indifférent à cette situation ? » L'auteur ne cherche pas de réponse, il affirme sa conviction."
+ },
+ {
+  "id": 271,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est l'effet de la répétition dans un texte argumentatif ?",
+  "back": "Répéter un mot ou une idée insiste sur ce qui est essentiel et marque les esprits. Elle renforce la thèse. Un lecteur attentif repère ainsi ce que l'auteur juge le plus important."
+ },
+ {
+  "id": 272,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaître un texte qui cherche à persuader plutôt qu'à informer ?",
+  "back": "Il emploie un vocabulaire chargé d'émotion, des adjectifs de jugement et des formules d'appel au lecteur comme « imaginez » ou « il faut ». Le texte informatif reste neutre et factuel."
+ },
+ {
+  "id": 273,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « nuancer son propos » ?",
+  "back": "C'est éviter une affirmation absolue en reconnaissant des limites ou des exceptions. Exemple : « Cette mesure est utile dans la plupart des cas, mais pas partout ». Les mots « souvent » ou « parfois » nuancent."
+ },
+ {
+  "id": 274,
+  "domain": "comprehension_ecrite",
+  "front": "Comment un auteur montre-t-il qu'il hiérarchise ses arguments ?",
+  "back": "Par des expressions comme « surtout », « avant tout », « le plus important » ou « enfin ». Elles indiquent quel argument pèse le plus. Les questions demandent souvent l'argument principal."
+ },
+ {
+  "id": 275,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie l'expression « tirer une conclusion » en lecture ?",
+  "back": "C'est relier les arguments d'un texte pour en dégager la conséquence logique. Le lecteur formule ce que l'auteur veut démontrer, même quand la conclusion n'est pas écrite explicitement."
+ },
+ {
+  "id": 276,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre un argument et un exemple ?",
+  "back": "L'argument est une raison générale qui soutient la thèse, tandis que l'exemple est un cas précis qui l'illustre. Exemple : « Le vélo est écologique » est un argument, « à Montréal, 5 % des trajets se font à vélo » un exemple."
+ },
+ {
+  "id": 277,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'une inférence en compréhension écrite ?",
+  "back": "Faire une inférence, c'est déduire une information non écrite à partir d'indices du texte. Exemple : « Elle ouvrit son parapluie » permet d'en déduire qu'il pleut, même si le mot n'apparaît pas."
+ },
+ {
+  "id": 278,
+  "domain": "comprehension_ecrite",
+  "front": "Sur quoi doit reposer une bonne inférence ?",
+  "back": "Elle repose uniquement sur des indices présents dans le texte, jamais sur vos idées personnelles. Si aucun passage ne soutient la déduction, l'option proposée est probablement fausse."
+ },
+ {
+  "id": 279,
+  "domain": "comprehension_ecrite",
+  "front": "Comment passer de ce que le texte dit à ce qu'il suggère ?",
+  "back": "Relevez les indices : mots choisis, détails, ton, contexte. Demandez-vous : « Que veut faire comprendre l'auteur ? » Exemple : « Le train arrive toujours en retard » suggère un mécontentement."
+ },
+ {
+  "id": 280,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce que l'intention de l'auteur ?",
+  "back": "C'est le but pour lequel il écrit : informer, convaincre, raconter, critiquer, inviter ou avertir. Identifier ce but permet de répondre aux questions du type « Pourquoi l'auteur écrit-il ce texte ? »."
+ },
+ {
+  "id": 281,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaître que l'auteur veut avertir le lecteur ?",
+  "back": "On y trouve des verbes de mise en garde, des conditionnels ou des mots comme « attention », « danger » et « risque ». Exemple : « Il est vivement déconseillé de partir sans équipement »."
+ },
+ {
+  "id": 282,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaître que l'auteur veut critiquer ?",
+  "back": "L'auteur emploie des mots négatifs, souligne des défauts ou des contradictions, parfois avec ironie. Exemple : « Une fois de plus, la ville a promis beaucoup et réalisé peu »."
+ },
+ {
+  "id": 283,
+  "domain": "comprehension_ecrite",
+  "front": "Comment reconnaître que l'auteur veut inviter ou encourager ?",
+  "back": "Il utilise l'impératif, des verbes d'appel et un ton chaleureux. Exemple : « Venez nombreux découvrir notre exposition ! » L'objectif est de pousser le lecteur à agir."
+ },
+ {
+  "id": 284,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle différence entre un titre qui informe et un titre qui provoque ?",
+  "back": "Un titre informatif donne le sujet clairement. Un titre provocant ou ironique attire l'attention et suggère un jugement. Son sens se comprend alors à la lumière de tout l'article."
+ },
+ {
+  "id": 285,
+  "domain": "comprehension_ecrite",
+  "front": "Comment déduire l'attitude de l'auteur envers son sujet ?",
+  "back": "Observez les adjectifs, les adverbes d'intensité et les verbes d'opinion. « Malheureusement » exprime le regret, « heureusement » le soulagement. Ces mots révèlent des sentiments que le texte ne nomme pas toujours."
+ },
+ {
+  "id": 286,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi servent les adverbes d'opinion comme « malheureusement » ou « curieusement » ?",
+  "back": "Ils montrent le jugement de l'auteur sur un fait sans le dire explicitement. « Curieusement, personne n'a protesté » suggère de l'étonnement. Ils sont des indices précieux pour l'inférence."
+ },
+ {
+  "id": 287,
+  "domain": "comprehension_ecrite",
+  "front": "Comment comprendre une information donnée par le contexte plutôt que par une phrase directe ?",
+  "back": "Reliez plusieurs phrases entre elles. Exemple : « Les rues étaient vides, les magasins fermés » permet de déduire qu'on est un jour férié ou en pleine nuit. Les indices s'additionnent."
+ },
+ {
+  "id": 288,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi une réponse plausible n'est-elle pas toujours la bonne ?",
+  "back": "Une option peut sembler logique sans être soutenue par le texte. La bonne réponse se prouve par un passage précis. Demandez-vous : « Où le texte le dit-il, directement ou par indice ? »."
+ },
+ {
+  "id": 289,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire face à une question sur le sentiment d'un personnage ?",
+  "back": "Cherchez les verbes d'action, les paroles rapportées et les adjectifs qui décrivent son comportement. Exemple : « Il serrait les poings » indique la colère, même si le mot « colère » est absent."
+ },
+ {
+  "id": 290,
+  "domain": "comprehension_ecrite",
+  "front": "Comment interpréter un détail inhabituel dans un texte ?",
+  "back": "Un détail répété ou mis en valeur sert souvent à suggérer une idée importante. Demandez-vous pourquoi l'auteur l'a choisi et ce qu'il révèle de la situation ou du personnage."
+ },
+ {
+  "id": 291,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « lire entre les lignes » ?",
+  "back": "C'est comprendre ce que le texte laisse entendre sans l'écrire, grâce au ton, aux sous-entendus et aux silences. C'est la compétence testée par les questions d'inférence et d'intention de l'auteur."
+ },
+ {
+  "id": 292,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distinguer ce que dit le texte et ce que le candidat pense ?",
+  "back": "Le texte seul fait foi. Une réponse juste est toujours soutenue par un passage, même indirectement. Écartez toute option qui exige une connaissance extérieure ou une opinion personnelle."
+ },
+ {
+  "id": 293,
+  "domain": "comprehension_ecrite",
+  "front": "Comment répondre à « Que peut-on conclure de ce passage ? »",
+  "back": "Choisissez l'option qui découle logiquement des informations données, sans en ajouter. Une conclusion trop forte ou trop générale par rapport au passage est souvent un piège."
+ },
+ {
+  "id": 294,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qu'une généralisation abusive dans les options de réponse ?",
+  "back": "C'est une option qui étend à tous un fait qui concerne quelques-uns. Exemple : le texte dit que « certains habitants protestent » et l'option affirme que « tous les habitants refusent ». Elle est fausse."
+ },
+ {
+  "id": 295,
+  "domain": "comprehension_ecrite",
+  "front": "Comment la comparaison d'un texte avec un autre peut-elle révéler l'intention ?",
+  "back": "En comparant deux points de vue sur un même sujet, on voit ce que chaque auteur valorise ou critique. Les mots choisis et les exemples retenus révèlent la position de chacun."
+ },
+ {
+  "id": 296,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi servent les citations dans un article de presse ?",
+  "back": "Elles donnent la parole à des témoins ou des experts et appuient l'information. Le journaliste peut ainsi laisser entendre une opinion sans la formuler lui-même. Observez qui est cité et pourquoi."
+ },
+ {
+  "id": 297,
+  "domain": "comprehension_ecrite",
+  "front": "Comment un auteur laisse-t-il percevoir son humour dans un texte ?",
+  "back": "Par l'exagération, le décalage, le jeu de mots ou la comparaison inattendue. L'humour est un indice d'intention : il cherche à amuser ou à critiquer avec légèreté. Il faut éviter de le prendre au pied de la lettre."
+ },
+ {
+  "id": 298,
+  "domain": "comprehension_ecrite",
+  "front": "Que faire quand deux options semblent correctes ?",
+  "back": "Relisez la question et le passage pour trouver la nuance qui sépare les options : une portée plus large, un mot absolu ou un détail absent. L'une des deux dépasse toujours ce que dit le texte."
+ },
+ {
+  "id": 299,
+  "domain": "comprehension_ecrite",
+  "front": "Comment vérifier une réponse d'inférence avant de la valider ?",
+  "back": "Retrouvez dans le texte au moins un indice précis qui la soutient, et vérifiez qu'aucune phrase ne la contredit. Si vous pouvez montrer l'indice du doigt, votre réponse est solide."
+ },
+ {
+  "id": 300,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi la conclusion d'un texte aide-t-elle à saisir l'intention de l'auteur ?",
+  "back": "La conclusion reprend souvent le message final : un appel à agir, un avertissement ou un bilan. Elle confirme si l'auteur voulait informer, convaincre ou critiquer. Lisez-la attentivement avant de répondre."
+ },
+ {
+  "id": 301,
+  "domain": "comprehension_ecrite",
+  "front": "Quand emploie-t-on le passé composé plutôt que l'imparfait dans un récit ?",
+  "back": "Le passé composé exprime une action terminée ou ponctuelle, alors que l'imparfait décrit le décor ou une habitude. Exemple : « Il pleuvait quand je suis sorti de la gare. »"
+ },
+ {
+  "id": 302,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le passé composé avec l'auxiliaire être ?",
+  "back": "On met être au présent puis le participe passé, qui s'accorde avec le sujet. Exemple : « Elles sont arrivées hier soir. » Cet usage concerne les verbes de mouvement et les verbes pronominaux."
+ },
+ {
+  "id": 303,
+  "domain": "comprehension_ecrite",
+  "front": "Quels verbes se conjuguent avec être au passé composé ?",
+  "back": "Aller, venir, partir, arriver, entrer, sortir, naître, mourir, tomber, rester, monter et descendre, ainsi que tous les verbes pronominaux. Exemple : « Nous sommes restés à Montréal. »"
+ },
+ {
+  "id": 304,
+  "domain": "comprehension_ecrite",
+  "front": "Quand le participe passé avec avoir s'accorde-t-il ?",
+  "back": "Il s'accorde avec le complément d'objet direct seulement s'il est placé avant le verbe. Exemple : « Les lettres que j'ai écrites sont parties. » Sinon, il reste invariable : « J'ai écrit des lettres. »"
+ },
+ {
+  "id": 305,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on l'imparfait et quelles sont ses terminaisons ?",
+  "back": "On prend le radical de nous au présent, puis on ajoute -ais, -ais, -ait, -ions, -iez, -aient. Exemple : nous finissons donne « je finissais ». Seul être a un radical particulier : j'étais."
+ },
+ {
+  "id": 306,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la valeur du plus-que-parfait dans une phrase ?",
+  "back": "Il exprime une action antérieure à une autre action passée. Exemple : « Quand je suis arrivé, le train était déjà parti. » On le forme avec l'imparfait de l'auxiliaire et le participe passé."
+ },
+ {
+  "id": 307,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le futur simple des verbes réguliers ?",
+  "back": "On ajoute les terminaisons -ai, -as, -a, -ons, -ez, -ont à l'infinitif du verbe. Exemple : « Nous finirons le dossier demain. » Pour les verbes en -re, on retire le e final : je vendrai."
+ },
+ {
+  "id": 308,
+  "domain": "comprehension_ecrite",
+  "front": "Quels sont des verbes courants à radical irrégulier au futur simple ?",
+  "back": "Aller devient ir-, avoir devient aur-, être devient ser-, faire devient fer-, venir devient viendr-, pouvoir devient pourr-. Exemple : « Demain, il fera beau et je pourrai sortir. »"
+ },
+ {
+  "id": 309,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le futur proche et quand l'utilise-t-on ?",
+  "back": "On conjugue aller au présent suivi de l'infinitif. Exemple : « Je vais appeler mon voisin. » Il exprime une action très proche ou une intention, souvent plus concrète que le futur simple."
+ },
+ {
+  "id": 310,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi sert le futur antérieur et comment se forme-t-il ?",
+  "back": "Il exprime une action qui sera achevée avant une autre action future. Exemple : « Quand tu arriveras, j'aurai terminé mon travail. » On emploie le futur de l'auxiliaire et le participe passé."
+ },
+ {
+  "id": 311,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le conditionnel présent ?",
+  "back": "On prend le radical du futur et on ajoute les terminaisons de l'imparfait. Exemple : « Je voudrais un renseignement » ou « Il viendrait s'il pouvait. » Il sert aussi à la politesse et à l'hypothèse."
+ },
+ {
+  "id": 312,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre le conditionnel présent et le conditionnel passé ?",
+  "back": "Le présent exprime une action possible ou une politesse, le passé exprime un regret ou une hypothèse irréalisée. Exemple : « J'aurais aimé venir, mais j'étais malade. »"
+ },
+ {
+  "id": 313,
+  "domain": "comprehension_ecrite",
+  "front": "Quel temps utilise-t-on après « si » pour exprimer une hypothèse réalisable ?",
+  "back": "Après si, on emploie le présent, et la principale est au futur. Exemple : « Si tu étudies bien, tu réussiras l'examen. » Dans une hypothèse, on n'emploie jamais le futur ni le conditionnel juste après si."
+ },
+ {
+  "id": 314,
+  "domain": "comprehension_ecrite",
+  "front": "Comment construit-on une hypothèse irréelle dans le présent avec « si » ?",
+  "back": "On met l'imparfait après si et le conditionnel présent dans la principale. Exemple : « Si j'avais plus de temps, je voyagerais davantage. » La condition est peu probable ou contraire à la réalité."
+ },
+ {
+  "id": 315,
+  "domain": "comprehension_ecrite",
+  "front": "Comment construit-on une hypothèse irréelle dans le passé avec « si » ?",
+  "back": "On emploie le plus-que-parfait après si et le conditionnel passé dans la principale. Exemple : « Si tu m'avais prévenu, je serais venu plus tôt. » La condition n'a pas été réalisée."
+ },
+ {
+  "id": 316,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre le présent et le passé récent (venir de) ?",
+  "back": "Venir de suivi de l'infinitif indique une action qui vient juste de se terminer. Exemple : « Le directeur vient de partir. » Au passé composé, on dirait « est parti », sans l'idée de proximité."
+ },
+ {
+  "id": 317,
+  "domain": "comprehension_ecrite",
+  "front": "Quand emploie-t-on le présent continu avec « être en train de » ?",
+  "back": "Cette tournure insiste sur une action en cours de déroulement. Exemple : « Elle est en train de rédiger son rapport. » Elle remplace souvent le simple présent quand on veut souligner la durée."
+ },
+ {
+  "id": 318,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distingue-t-on « depuis », « il y a » et « pendant » pour le temps ?",
+  "back": "Depuis marque le début d'une action encore vraie : « J'habite ici depuis 2020. » Il y a situe un moment passé : « Il est parti il y a trois jours. » Pendant indique la durée."
+ },
+ {
+  "id": 319,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le rôle de l'impératif et comment se forme-t-il ?",
+  "back": "Il sert à donner un ordre, un conseil ou une consigne, sans pronom sujet. Exemple : « Parle moins fort ! » Pour les verbes en -er, on supprime le s à la deuxième personne du singulier."
+ },
+ {
+  "id": 320,
+  "domain": "comprehension_ecrite",
+  "front": "Où place-t-on les pronoms à l'impératif affirmatif et négatif ?",
+  "back": "À l'affirmatif, ils suivent le verbe avec des traits d'union : « Donne-le-moi. » Au négatif, ils précèdent le verbe : « Ne me le donne pas. » Me devient moi après le verbe."
+ },
+ {
+  "id": 321,
+  "domain": "comprehension_ecrite",
+  "front": "Quand utilise-t-on le subjonctif présent après certaines expressions ?",
+  "back": "On l'emploie après les verbes de volonté, de doute, d'émotion et de nécessité. Exemples : « Il faut que tu partes », « Je veux qu'il vienne », « Je doute qu'elle sache. »"
+ },
+ {
+  "id": 322,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le subjonctif présent des verbes réguliers ?",
+  "back": "On prend le radical de ils au présent et on ajoute -e, -es, -e, -ions, -iez, -ent. Exemple : « Il faut que vous finissiez avant midi. » Les formes nous et vous ressemblent à l'imparfait."
+ },
+ {
+  "id": 323,
+  "domain": "comprehension_ecrite",
+  "front": "Quels verbes ont un subjonctif présent irrégulier fréquent à connaître ?",
+  "back": "Être donne que je sois, avoir donne que j'aie, aller donne que j'aille, faire donne que je fasse, pouvoir donne que je puisse. Exemple : « Il faut que tu sois prêt à huit heures. »"
+ },
+ {
+  "id": 324,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi dit-on « bien que » suivi du subjonctif ?",
+  "back": "Les conjonctions de concession comme bien que et quoique exigent le subjonctif, comme à condition que ou à moins que, qui expriment une condition ou une restriction. Exemple : « Bien que le trajet soit long, nous partirons tôt. » Malgré que n'est pas recommandé."
+ },
+ {
+  "id": 325,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « après que » et « avant que » pour le mode ?",
+  "back": "Avant que exige le subjonctif : « Avant qu'il parte, appelle-le. » Après que se construit normalement avec l'indicatif : « Après qu'il est parti, j'ai rangé. » C'est une règle souvent testée."
+ },
+ {
+  "id": 326,
+  "domain": "comprehension_ecrite",
+  "front": "Quand utilise-t-on le subjonctif passé et comment se forme-t-il ?",
+  "back": "On l'emploie pour une action achevée avant l'action de la principale. Exemple : « Je suis content que tu aies réussi. » On forme avec le subjonctif de l'auxiliaire et le participe passé."
+ },
+ {
+  "id": 327,
+  "domain": "comprehension_ecrite",
+  "front": "Quand choisit-on l'infinitif au lieu du subjonctif ?",
+  "back": "Quand les deux verbes ont le même sujet, on préfère l'infinitif. Exemple : « Je veux partir » plutôt que « Je veux que je parte. » Avec deux sujets différents, le subjonctif s'impose."
+ },
+ {
+  "id": 328,
+  "domain": "comprehension_ecrite",
+  "front": "Quand emploie-t-on le subjonctif après un verbe d'opinion à la forme négative ?",
+  "back": "Penser, croire et trouver à la forme négative ou interrogative peuvent entraîner le subjonctif. Exemple : « Je ne pense pas qu'il soit prêt. » À l'affirmative, on garde l'indicatif : « Je pense qu'il est prêt. »"
+ },
+ {
+  "id": 329,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la forme du gérondif et quelle est sa valeur ?",
+  "back": "Le gérondif se compose de en suivi du participe présent. Exemple : « Il lit en marchant. » Il exprime la simultanéité, la manière ou la cause, et son sujet est celui du verbe principal."
+ },
+ {
+  "id": 330,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le participe présent et à quoi sert-il ?",
+  "back": "On prend le radical de nous au présent et on ajoute -ant. Exemple : « Les étudiants travaillant ici sont stagiaires. » Il peut remplacer une proposition relative ou exprimer la cause."
+ },
+ {
+  "id": 331,
+  "domain": "comprehension_ecrite",
+  "front": "Quels pronoms compléments d'objet direct existent en français ?",
+  "back": "Me, te, le, la, nous, vous, les remplacent un nom complément direct. Exemple : « Je vois la directrice » devient « Je la vois. » Le pronom se place devant le verbe conjugué."
+ },
+ {
+  "id": 332,
+  "domain": "comprehension_ecrite",
+  "front": "Quels pronoms compléments d'objet indirect existent en français ?",
+  "back": "Me, te, lui, nous, vous, leur remplacent à + personne. Exemple : « Je parle à mes collègues » devient « Je leur parle. » Lui est utilisé pour le masculin et le féminin."
+ },
+ {
+  "id": 333,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi sert le pronom « y » et que remplace-t-il ?",
+  "back": "Y remplace un complément de lieu ou un complément introduit par à, pour une chose. Exemple : « Je vais à Toronto » devient « J'y vais. » « Il pense à son avenir » devient « Il y pense. »"
+ },
+ {
+  "id": 334,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi sert le pronom « en » et que remplace-t-il ?",
+  "back": "En remplace un complément introduit par de ou une quantité. Exemple : « J'ai besoin de conseils » devient « J'en ai besoin. » Aussi : « Elle a trois frères » devient « Elle en a trois. »"
+ },
+ {
+  "id": 335,
+  "domain": "comprehension_ecrite",
+  "front": "Dans quel ordre place-t-on deux pronoms devant le verbe ?",
+  "back": "L'ordre est me, te, se, nous, vous, puis le, la, les, puis lui, leur, puis y, puis en. Exemple : « Il me les donne » et « Je lui en ai parlé. »"
+ },
+ {
+  "id": 336,
+  "domain": "comprehension_ecrite",
+  "front": "Comment accorde-t-on le participe passé avec le pronom « en » ?",
+  "back": "Avec le pronom en, le participe passé reste invariable. Exemple : « Des cartes postales, j'en ai envoyé plusieurs. » Il n'y a pas d'accord, même si le nom remplacé est pluriel."
+ },
+ {
+  "id": 337,
+  "domain": "comprehension_ecrite",
+  "front": "Quand utilise-t-on les pronoms toniques moi, toi, lui, elle ?",
+  "back": "Ils s'emploient après une préposition, pour insister ou dans une réponse courte. Exemples : « Viens avec moi », « Moi, je préfère partir », « Qui a téléphoné ? Lui. »"
+ },
+ {
+  "id": 338,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « celui-ci » et « celui qui » ?",
+  "back": "Celui-ci désigne un élément précis proche : « Je prends celui-ci. » Celui qui introduit une précision avec une relative : « Celui qui arrive est mon cousin. » Ce sont des pronoms démonstratifs."
+ },
+ {
+  "id": 339,
+  "domain": "comprehension_ecrite",
+  "front": "Quels sont les pronoms possessifs et comment s'accordent-ils ?",
+  "back": "Le mien, le tien, le sien, le nôtre, le vôtre, le leur et leurs formes féminines et plurielles. Exemple : « Ma voiture est vieille, la leur est neuve. » Ils s'accordent avec l'objet possédé."
+ },
+ {
+  "id": 340,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifient les pronoms indéfinis « quelqu'un », « personne » et « rien » ?",
+  "back": "Quelqu'un désigne une personne non précisée, personne et rien expriment le vide avec ne. Exemples : « Quelqu'un a appelé », « Je ne vois personne », « Il n'a rien dit. »"
+ },
+ {
+  "id": 341,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on « tout », « tous » et « toutes » selon leur nature ?",
+  "back": "Tout est adjectif, pronom ou adverbe, et s'accorde selon son rôle. Exemples : « tous les jours », « Ils sont tous venus », « Elle est toute contente. » Devant un adjectif féminin commençant par une consonne, tout s'accorde."
+ },
+ {
+  "id": 342,
+  "domain": "comprehension_ecrite",
+  "front": "Comment fait-on l'accord de l'adjectif qualificatif en genre et en nombre ?",
+  "back": "L'adjectif s'accorde avec le nom qu'il qualifie. Exemple : « une grande maison, des maisons blanches. » Le féminin ajoute souvent un e, le pluriel ajoute souvent un s."
+ },
+ {
+  "id": 343,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la règle d'accord d'un adjectif avec plusieurs noms de genres différents ?",
+  "back": "L'adjectif se met au masculin pluriel. Exemple : « un chat et une chienne noirs. » Le masculin l'emporte lorsque les noms sont de genres différents."
+ },
+ {
+  "id": 344,
+  "domain": "comprehension_ecrite",
+  "front": "Comment s'accordent les adjectifs de couleur composés ou issus d'un nom ?",
+  "back": "Les adjectifs composés comme bleu clair restent invariables, tout comme orange et marron qui sont issus de noms. Exemple : « des chemises bleu clair, des yeux marron. »"
+ },
+ {
+  "id": 345,
+  "domain": "comprehension_ecrite",
+  "front": "Comment s'accorde le participe passé employé avec être ?",
+  "back": "Il s'accorde en genre et en nombre avec le sujet. Exemple : « Les candidates sont arrivées à l'heure. » Pour les verbes pronominaux, l'accord se fait souvent avec le sujet aussi."
+ },
+ {
+  "id": 346,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la règle d'accord du verbe avec un sujet collectif comme « la plupart » ?",
+  "back": "La plupart des, un grand nombre de et beaucoup de entraînent un verbe au pluriel. Exemple : « La plupart des candidats ont réussi. » Avec un collectif seul comme la foule, on garde le singulier."
+ },
+ {
+  "id": 347,
+  "domain": "comprehension_ecrite",
+  "front": "Quand le verbe s'accorde-t-il avec un sujet éloigné du verbe ?",
+  "back": "Le verbe s'accorde toujours avec son véritable sujet, même séparé par des mots intercalés. Exemple : « Les employés de cette entreprise travaillent beaucoup. » Il faut repérer le noyau du groupe sujet."
+ },
+ {
+  "id": 348,
+  "domain": "comprehension_ecrite",
+  "front": "Comment s'accorde le verbe avec « ni l'un ni l'autre » ?",
+  "back": "Le verbe se met généralement au pluriel, mais le singulier est admis. Exemple : « Ni l'un ni l'autre ne sont venus. » Avec qui, le verbe suit l'antécédent : « C'est moi qui ai raison. »"
+ },
+ {
+  "id": 349,
+  "domain": "comprehension_ecrite",
+  "front": "Comment s'accorde le participe passé des verbes pronominaux ?",
+  "back": "Le participe s'accorde avec le sujet quand le pronom est complément direct. Exemple : « Elle s'est lavée. » Il reste invariable si le pronom est complément indirect : « Elle s'est lavé les mains. »"
+ },
+ {
+  "id": 350,
+  "domain": "comprehension_ecrite",
+  "front": "Qu'est-ce qui distingue les verbes pronominaux réfléchis, réciproques et essentiellement pronominaux ?",
+  "back": "Réfléchi : « Il se lave. » Réciproque : « Ils se parlent. » Essentiellement pronominal : « Elle s'évanouit. » Dans ce dernier cas, le verbe n'existe pas sans le pronom."
+ },
+ {
+  "id": 351,
+  "domain": "comprehension_ecrite",
+  "front": "Quels pronoms relatifs simples utilise-t-on pour sujet et complément direct ?",
+  "back": "Qui remplace le sujet, que remplace le complément direct. Exemples : « L'homme qui parle est mon oncle », « Le livre que je lis est long. » Que devient qu' devant une voyelle."
+ },
+ {
+  "id": 352,
+  "domain": "comprehension_ecrite",
+  "front": "Quand emploie-t-on le pronom relatif « dont » ?",
+  "back": "Dont remplace un complément introduit par de. Exemples : « Le film dont je parle est drôle », « La femme dont le fils est médecin. » Il évite de répéter de plus le nom."
+ },
+ {
+  "id": 353,
+  "domain": "comprehension_ecrite",
+  "front": "Que remplace le pronom relatif « où » ?",
+  "back": "Où remplace un complément de lieu ou de temps. Exemples : « La ville où je suis né est petite », « Le jour où il est parti, il neigeait. » On ne dit pas « que » dans ces cas."
+ },
+ {
+  "id": 354,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on « lequel », « laquelle » après une préposition ?",
+  "back": "Après une préposition, on utilise lequel et ses formes pour les choses. Exemple : « La raison pour laquelle il part est claire. » Avec à et de, on contracte : auquel, duquel, auxquels."
+ },
+ {
+  "id": 355,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « ce qui », « ce que » et « ce dont » ?",
+  "back": "Ce sont des relatifs sans antécédent : ce qui est sujet, ce que est complément direct, ce dont remplace de. Exemples : « Dis-moi ce qui se passe », « Voici ce dont j'ai besoin. »"
+ },
+ {
+  "id": 356,
+  "domain": "comprehension_ecrite",
+  "front": "Comment s'accorde le participe passé quand le relatif « que » est complément direct ?",
+  "back": "Le participe passé avec avoir s'accorde avec le pronom que, qui représente l'antécédent. Exemple : « Les erreurs que j'ai corrigées étaient graves. » L'accord se fait avec les erreurs."
+ },
+ {
+  "id": 357,
+  "domain": "comprehension_ecrite",
+  "front": "Quand utilise-t-on le subjonctif dans une proposition relative ?",
+  "back": "On l'emploie quand l'antécédent est cherché, souhaité ou nié. Exemple : « Je cherche un logement qui soit calme. » Après un superlatif, on trouve aussi le subjonctif : « C'est le meilleur film que j'aie vu. »"
+ },
+ {
+  "id": 358,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on la voix passive à un temps simple ?",
+  "back": "On conjugue être au temps voulu et on ajoute le participe passé accordé avec le sujet. Exemple : « Le dossier est étudié par le comité. » Le complément d'agent commence souvent par par."
+ },
+ {
+  "id": 359,
+  "domain": "comprehension_ecrite",
+  "front": "Comment transforme-t-on une phrase active en phrase passive ?",
+  "back": "Le complément d'objet direct devient sujet, le sujet devient complément d'agent introduit par par. Exemple : « Le maire signe le contrat » devient « Le contrat est signé par le maire. »"
+ },
+ {
+  "id": 360,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le passif au passé composé ?",
+  "back": "On emploie être au passé composé, puis le participe passé du verbe. Exemple : « La loi a été adoptée la semaine dernière. » Le participe passé de être, été, reste invariable."
+ },
+ {
+  "id": 361,
+  "domain": "comprehension_ecrite",
+  "front": "Quand utilise-t-on la voix passive plutôt que la voix active ?",
+  "back": "On l'emploie quand l'agent est inconnu, sans importance ou évident. Exemple : « Le pont a été réparé. » C'est fréquent dans les articles de presse et les textes administratifs."
+ },
+ {
+  "id": 362,
+  "domain": "comprehension_ecrite",
+  "front": "Quels verbes ne peuvent pas être mis au passif ?",
+  "back": "Les verbes intransitifs, comme dormir ou arriver, ainsi que la plupart des verbes dont l'objet est indirect avec à, comme parler à, téléphoner à ou ressembler à. Exemple impossible : « Il est arrivé par elle. »"
+ },
+ {
+  "id": 363,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprime-t-on un sens passif avec un verbe pronominal ?",
+  "back": "Le verbe pronominal à sens passif s'emploie surtout à la troisième personne, avec un sujet chose. Exemple : « Ce plat se mange froid. » Il remplace une tournure avec on."
+ },
+ {
+  "id": 364,
+  "domain": "comprehension_ecrite",
+  "front": "Comment construit-on la forme « on » pour éviter un passif ?",
+  "back": "On peut remplacer le passif par on et la voix active. Exemple : « On a reporté la réunion » au lieu de « La réunion a été reportée. » On cache l'agent en gardant une construction simple."
+ },
+ {
+  "id": 365,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la place de l'adverbe avec un verbe au passé composé ?",
+  "back": "L'adverbe court se place souvent entre l'auxiliaire et le participe passé. Exemple : « Il a déjà fini. » Les adverbes en -ment longs suivent plutôt le participe : « Il a répondu clairement. »"
+ },
+ {
+  "id": 366,
+  "domain": "comprehension_ecrite",
+  "front": "Comment fait-on la négation avec ne ... pas aux temps composés ?",
+  "back": "Ne se place avant l'auxiliaire et pas après lui. Exemple : « Je n'ai pas compris. » Avec plusieurs négations, on a ne ... jamais, ne ... plus, ne ... rien, ne ... personne."
+ },
+ {
+  "id": 367,
+  "domain": "comprehension_ecrite",
+  "front": "Où place-t-on « personne » et « rien » à la forme négative composée ?",
+  "back": "Rien se place avant le participe : « Je n'ai rien vu. » Personne se place après le participe : « Je n'ai vu personne. » Cette différence est souvent testée."
+ },
+ {
+  "id": 368,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « ne ... que » et « ne ... pas » ?",
+  "back": "Ne ... que signifie seulement et n'est pas une vraie négation. Exemple : « Il n'a que dix euros » veut dire qu'il a dix euros. Avec ne ... pas, on nie : « Il n'a pas dix euros. »"
+ },
+ {
+  "id": 369,
+  "domain": "comprehension_ecrite",
+  "front": "Comment forme-t-on le comparatif de supériorité, d'égalité et d'infériorité ?",
+  "back": "Plus que, aussi que et moins que. Exemple : « Il est plus grand que moi », « aussi grand que moi », « moins grand que moi. » Le comparatif de bon est meilleur, celui de bien est mieux."
+ },
+ {
+  "id": 370,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on le superlatif relatif en français ?",
+  "back": "On place le, la ou les devant le comparatif, suivi de de. Exemple : « C'est la plus grande ville du pays. » Pour bon, on dit le meilleur ; pour bien, on dit le mieux."
+ },
+ {
+  "id": 371,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle différence y a-t-il entre « bon » et « bien » ?",
+  "back": "Bon est un adjectif et s'accorde : « un bon repas. » Bien est un adverbe et reste invariable : « Elle chante bien. » Leurs comparatifs sont meilleur et mieux."
+ },
+ {
+  "id": 372,
+  "domain": "comprehension_ecrite",
+  "front": "Quand utilise-t-on le partitif du, de la, des ?",
+  "back": "Le partitif désigne une quantité indéterminée d'une chose. Exemple : « Je mange du pain et de la soupe. » Après une négation ou une quantité, on emploie de : « Je ne mange pas de pain. »"
+ },
+ {
+  "id": 373,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre l'article défini et l'article indéfini ?",
+  "back": "L'article défini, le, la, les, désigne un élément connu. L'indéfini, un, une, des, introduit un élément nouveau. Exemple : « J'ai vu un film hier ; le film était long. »"
+ },
+ {
+  "id": 374,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on les prépositions devant les noms de villes et de pays ?",
+  "back": "On dit à devant une ville : « à Paris. » Devant un pays féminin, on dit en : « en France. » Devant un pays masculin, on dit au : « au Canada. »"
+ },
+ {
+  "id": 375,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle préposition utilise-t-on devant un infinitif après certains verbes ?",
+  "back": "Certains verbes veulent à : « apprendre à nager. » D'autres veulent de : « décider de partir. » Il faut mémoriser chaque verbe, car la préposition change le sens."
+ },
+ {
+  "id": 376,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « quelque » et « quel que » ?",
+  "back": "Quelque devant un nom signifie plusieurs : « quelques amis. » Quel que, en deux mots, s'accorde et introduit le subjonctif : « Quelle que soit la raison, appelle-moi. »"
+ },
+ {
+  "id": 377,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distingue-t-on « quand », « quant à » et « qu'en » ?",
+  "back": "Quand marque le temps : « Quand viens-tu ? » Quant à signifie en ce qui concerne : « Quant à moi, je reste. » Qu'en est la forme élidée de que et en : « Qu'en pensez-vous ? »"
+ },
+ {
+  "id": 378,
+  "domain": "comprehension_ecrite",
+  "front": "Comment différencie-t-on « a » et « à », « ou » et « où » ?",
+  "back": "A sans accent est le verbe avoir : « Il a faim. » À avec accent est une préposition. Ou signifie ou bien, où indique un lieu ou un temps : « La ville où je vis. »"
+ },
+ {
+  "id": 379,
+  "domain": "comprehension_ecrite",
+  "front": "Comment différencie-t-on « son » et « sont », « on » et « ont » ?",
+  "back": "Son est un possessif : « son sac. » Sont est le verbe être. On est un pronom : « On part. » Ont est le verbe avoir : « Ils ont fini. » Remplacez par étaient ou avaient pour tester."
+ },
+ {
+  "id": 380,
+  "domain": "comprehension_ecrite",
+  "front": "Comment différencie-t-on « leur » pronom et « leur » possessif ?",
+  "back": "Leur pronom reste invariable et accompagne un verbe : « Je leur parle. » Leur possessif accompagne un nom et prend s au pluriel : « leurs enfants. » Test : remplacez par lui."
+ },
+ {
+  "id": 381,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « plutôt » et « plus tôt » ?",
+  "back": "Plutôt exprime une préférence ou une nuance : « Il est plutôt grand. » Plus tôt, en deux mots, est le contraire de plus tard : « Elle est arrivée plus tôt que prévu. »"
+ },
+ {
+  "id": 382,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on « malgré » et « bien que » ?",
+  "back": "Malgré est suivi d'un nom : « Malgré la pluie, il sort. » Bien que est suivi d'une proposition au subjonctif : « Bien qu'il pleuve, il sort. » Les deux expriment l'opposition."
+ },
+ {
+  "id": 383,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « parce que » et « puisque » ?",
+  "back": "Parce que introduit une cause nouvelle : « Il est absent parce qu'il est malade. » Puisque présente une cause connue de tous : « Puisque tu es là, aide-moi. »"
+ },
+ {
+  "id": 384,
+  "domain": "comprehension_ecrite",
+  "front": "Quand emploie-t-on « afin de » et « pour que » ?",
+  "back": "Afin de suit le même sujet avec un infinitif : « Il étudie afin de réussir. » Pour que ou afin que exigent le subjonctif avec un sujet différent : « Il explique pour que tout soit clair. »"
+ },
+ {
+  "id": 385,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprime-t-on la cause avec « grâce à » et « à cause de » ?",
+  "back": "Grâce à indique une cause positive : « Grâce à toi, j'ai réussi. » À cause de indique une cause négative ou neutre : « À cause de la grève, le train est annulé. »"
+ },
+ {
+  "id": 386,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on « donc », « alors » et « ainsi » comme connecteurs de conséquence ?",
+  "back": "Ils annoncent un résultat logique. Exemple : « Il pleut, donc je prends un parapluie. » Dans un texte de niveau soutenu, on rencontre aussi par conséquent et c'est pourquoi."
+ },
+ {
+  "id": 387,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprime-t-on l'opposition avec « pourtant », « cependant » et « toutefois » ?",
+  "back": "Ces adverbes marquent un contraste avec ce qui précède. Exemple : « Il a étudié ; pourtant il a échoué. » Ils sont fréquents dans les textes argumentatifs du TCF."
+ },
+ {
+  "id": 388,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la valeur de la forme « si ... c'est que » ?",
+  "back": "Elle exprime une cause avec insistance. Exemple : « S'il est en retard, c'est qu'il a raté le bus. » Elle permet d'expliquer un fait en donnant la raison probable."
+ },
+ {
+  "id": 389,
+  "domain": "comprehension_ecrite",
+  "front": "Quand emploie-t-on le pronom « on » et quels accords entraîne-t-il ?",
+  "back": "On équivaut à quelqu'un, les gens ou nous. Le verbe reste au singulier : « On part demain. » Quand on signifie nous, l'attribut peut s'accorder : « On est contents. »"
+ },
+ {
+  "id": 390,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprime-t-on la durée avec « pendant » et « pour » ?",
+  "back": "Pendant indique la durée réelle d'une action : « J'ai travaillé pendant deux heures. » Pour indique une durée prévue : « Je pars pour un mois. » Ne confondez pas les deux."
+ },
+ {
+  "id": 391,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la forme du discours indirect pour une question avec « est-ce que » ?",
+  "back": "On remplace la question par si : « Il demande : Est-ce que tu viens ? » devient « Il demande si tu viens. » Les temps et pronoms changent selon le contexte."
+ },
+ {
+  "id": 392,
+  "domain": "comprehension_ecrite",
+  "front": "Comment passe-t-on du discours direct au discours indirect au passé ?",
+  "back": "Le présent devient imparfait, le passé composé devient plus-que-parfait, le futur devient conditionnel. Exemple : « Il dit : Je viendrai » devient « Il a dit qu'il viendrait. »"
+ },
+ {
+  "id": 393,
+  "domain": "comprehension_ecrite",
+  "front": "Comment transforme-t-on un ordre en discours indirect ?",
+  "back": "On emploie de et l'infinitif. Exemple : « Il m'a dit : Ferme la porte » devient « Il m'a demandé de fermer la porte. » Les verbes demander, dire et ordonner sont courants."
+ },
+ {
+  "id": 394,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est l'emploi de « même » comme adjectif et comme adverbe ?",
+  "back": "Comme adjectif, il s'accorde : « les mêmes erreurs. » Comme adverbe, il reste invariable : « Même les experts hésitent. » Placé après un pronom, il s'accorde : « eux-mêmes. »"
+ },
+ {
+  "id": 395,
+  "domain": "comprehension_ecrite",
+  "front": "Comment emploie-t-on « chaque » et « chacun » ?",
+  "back": "Chaque est un adjectif devant un nom : « chaque matin. » Chacun est un pronom : « Chacun a sa chance. » Chaque reste toujours au singulier et ne se passe jamais du nom."
+ },
+ {
+  "id": 396,
+  "domain": "comprehension_ecrite",
+  "front": "Comment accorde-t-on « demi » et « mi » dans les expressions courantes ?",
+  "back": "Demi reste invariable devant le nom : « une demi-heure. » Après le nom, il s'accorde en genre : « une heure et demie. » Mi reste toujours invariable : « à la mi-mars. »"
+ },
+ {
+  "id": 397,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre les homophones « ces » et « ses » ?",
+  "back": "Ces est un démonstratif pluriel : « ces livres sont à moi. » Ses est un possessif pluriel : « Il range ses livres. » Remplacez par mes ou ces pour vérifier le sens."
+ },
+ {
+  "id": 398,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « quel », « quelle » et « qu'elle » ?",
+  "back": "Quel est un déterminant interrogatif : « Quelle heure est-il ? » Qu'elle est la contraction de que et elle : « Je pense qu'elle viendra. » Remplacez elle par il pour vérifier."
+ },
+ {
+  "id": 399,
+  "domain": "comprehension_ecrite",
+  "front": "Comment fait-on le pluriel des noms terminés en -al, -ail et -eau ?",
+  "back": "Les noms en -al font -aux : un journal, des journaux. Les noms en -eau prennent x : un bateau, des bateaux. Les noms en -ail font souvent -ails, sauf travail et vitrail devenant -aux."
+ },
+ {
+  "id": 400,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le pluriel des noms composés comme « un chef-lieu » ?",
+  "back": "On accorde les éléments qui sont des noms ou des adjectifs. Exemple : « des chefs-lieux », « des grands-mères. » Les mots invariables, comme verbes et adverbes, ne prennent pas la marque du pluriel."
+ },
+ {
+  "id": 401,
+  "domain": "comprehension_ecrite",
+  "front": "Quel connecteur de cause introduit un fait connu ou une évidence, par exemple dans une phrase avec « puisque » ?",
+  "back": "« Puisque » présente une cause déjà connue de l'interlocuteur. Exemple : « Puisque tu connais la ville, tu nous guideras. » Il se place souvent en début de phrase et s'emploie avec l'indicatif."
+ },
+ {
+  "id": 402,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle différence y a-t-il entre « parce que » et « car » pour exprimer la cause ?",
+  "back": "« Parce que » répond à la question « pourquoi ? » et peut commencer une subordonnée. « Car » relie deux propositions, ne se place jamais en début de phrase et sert surtout à l'écrit. Exemple : « Il reste, car il pleut. »"
+ },
+ {
+  "id": 403,
+  "domain": "comprehension_ecrite",
+  "front": "Comment utiliser « grâce à » et « à cause de » pour exprimer une cause ?",
+  "back": "« Grâce à » annonce une cause positive : « Grâce à ton aide, j'ai réussi. » « À cause de » annonce une cause négative ou neutre : « À cause du verglas, la route est fermée. » Les deux sont suivis d'un nom."
+ },
+ {
+  "id": 404,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « étant donné que » et dans quel type de texte l'emploie-t-on ?",
+  "back": "« Étant donné que » introduit une cause établie, avec l'indicatif, dans un registre soutenu. Exemple : « Étant donné que les places sont limitées, inscrivez-vous tôt. » Il est utile dans un courriel formel ou un texte argumentatif."
+ },
+ {
+  "id": 405,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est l'emploi de « en raison de » et de « du fait de » dans un texte formel ?",
+  "back": "Ces deux locutions sont suivies d'un nom et expriment la cause de façon administrative ou formelle. Exemple : « En raison de travaux, le bureau est fermé. » « Du fait de » est un peu plus soutenu et neutre."
+ },
+ {
+  "id": 406,
+  "domain": "comprehension_ecrite",
+  "front": "Quel verbe peut exprimer la cause sans connecteur, comme dans « Le retard est dû à une panne » ?",
+  "back": "Plusieurs verbes marquent la cause : « être dû à », « provenir de », « résulter de », « venir de ». Exemple : « Cette fatigue provient d'un manque de sommeil. » Ils évitent la répétition de « parce que » dans l'expression écrite."
+ },
+ {
+  "id": 407,
+  "domain": "comprehension_ecrite",
+  "front": "Quels connecteurs permettent d'exprimer la conséquence au début d'une phrase, comme « donc » ou « par conséquent » ?",
+  "back": "« Donc », « alors », « par conséquent » et « c'est pourquoi » introduisent la conséquence. Exemple : « Le train est annulé ; par conséquent, nous partirons demain. » « Par conséquent » est plus soutenu que « donc »."
+ },
+ {
+  "id": 408,
+  "domain": "comprehension_ecrite",
+  "front": "Comment construire une conséquence intense avec « si... que » ou « tellement... que » ?",
+  "back": "On place l'adjectif ou le verbe entre les deux parties : « Il est si fatigué qu'il s'endort. » Au Canada comme en France, « tellement... que » s'emploie aussi : « Il a tellement neigé que les écoles ont fermé. » L'indicatif suit « que »."
+ },
+ {
+  "id": 409,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « de sorte que » et « si bien que » ?",
+  "back": "Les deux annoncent une conséquence. « Si bien que » prend l'indicatif : « Il a plu, si bien que le match est annulé. » « De sorte que » prend l'indicatif pour un résultat, mais le subjonctif pour un but : « de sorte que tout soit prêt »."
+ },
+ {
+  "id": 410,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « aussi » en début de phrase, suivi de l'inversion du sujet, comme dans « Aussi a-t-il décidé de partir » ?",
+  "back": "« Aussi », placé en tête de phrase avec inversion, signifie « c'est pourquoi » et exprime la conséquence dans un style très soutenu. Exemple : « Le prix a augmenté ; aussi les ventes ont-elles baissé. » Sans inversion, « aussi » veut dire « également »."
+ },
+ {
+  "id": 411,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprimer la conséquence avec « d'où » et un nom, par exemple « d'où le retard » ?",
+  "back": "« D'où » est suivi d'un groupe nominal sans verbe et résume un résultat. Exemple : « Beaucoup de travaux sur la route, d'où ce retard. » Cette tournure concise est fréquente dans les textes de presse et dans l'expression écrite argumentative."
+ },
+ {
+  "id": 412,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles locutions expriment une conséquence très forte, comme « au point de » ou « à tel point que » ?",
+  "back": "« Au point de » ou « à tel point que » exprime une conséquence extrême. Exemple : « Il était stressé à tel point qu'il a oublié son nom. » Après « au point de », on emploie l'infinitif : « Il a trop travaillé au point de tomber malade. »"
+ },
+ {
+  "id": 413,
+  "domain": "comprehension_ecrite",
+  "front": "Quel connecteur oppose deux idées de façon directe : « mais », « cependant » ou « or » ?",
+  "back": "« Mais » est le plus courant : « Il est jeune, mais très compétent. » « Cependant » est plus formel et se place souvent en début de phrase. « Or » introduit un fait nouveau qui change le raisonnement : « Or, la situation a changé. »"
+ },
+ {
+  "id": 414,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la valeur de « tandis que » et « alors que » dans une phrase d'opposition ?",
+  "back": "Ces locutions comparent deux situations opposées. Exemple : « Marie préfère la ville, tandis que son frère adore la campagne. » « Alors que » peut aussi exprimer le temps ou la concession selon le contexte, donc relisez la phrase."
+ },
+ {
+  "id": 415,
+  "domain": "comprehension_ecrite",
+  "front": "Comment utiliser « par contre » et « en revanche » pour opposer deux aspects ?",
+  "back": "Les deux introduisent un contraste. « En revanche » appartient à la langue soignée : « Le salaire est bon ; en revanche, les horaires sont longs. » « Par contre » est très courant au Canada et à l'oral, mais l'écrit formel préfère « en revanche »."
+ },
+ {
+  "id": 416,
+  "domain": "comprehension_ecrite",
+  "front": "À quoi servent « au contraire » et « à l'inverse » dans une argumentation ?",
+  "back": "Ils présentent l'idée opposée à ce qui vient d'être dit. Exemple : « Le télétravail n'isole pas toujours ; au contraire, il peut renforcer les liens. » « À l'inverse » ouvre souvent un paragraphe qui développe l'autre point de vue."
+ },
+ {
+  "id": 417,
+  "domain": "comprehension_ecrite",
+  "front": "Comment employer « d'un côté... de l'autre côté » pour structurer un texte d'opinion ?",
+  "back": "Cette structure présente deux aspects d'un sujet. Exemple : « D'un côté, la voiture est pratique ; de l'autre, elle pollue. » Elle convient à la tâche 3, où il faut peser des points de vue avant de conclure."
+ },
+ {
+  "id": 418,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle nuance apporte « pourtant » par rapport à « mais » ?",
+  "back": "« Pourtant » exprime une opposition inattendue, qui contredit ce qu'on pourrait attendre. Exemple : « Il a étudié sans relâche ; pourtant, il a échoué. » On le place après le sujet ou en début de proposition."
+ },
+ {
+  "id": 419,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre une opposition et une concession en français écrit ?",
+  "back": "La concession admet un fait, mais montre qu'il n'empêche pas le résultat. Exemple : « Bien qu'il pleuve, nous sortons. » L'opposition, elle, contraste simplement deux idées. Les connecteurs concessifs demandent souvent le subjonctif."
+ },
+ {
+  "id": 420,
+  "domain": "comprehension_ecrite",
+  "front": "Quel mode suit « bien que » et « quoique » dans une phrase concessive ?",
+  "back": "Ces deux conjonctions sont suivies du subjonctif. Exemple : « Bien qu'il soit fatigué, il continue. » Ne dites pas « bien qu'il est ». L'erreur est fréquente à l'écrit."
+ },
+ {
+  "id": 421,
+  "domain": "comprehension_ecrite",
+  "front": "Comment employer « malgré » et « en dépit de » avec un nom ?",
+  "back": "Ces prépositions sont suivies d'un nom et marquent la concession sans verbe conjugué. Exemple : « Malgré la fatigue, elle a terminé. » « En dépit de » est plus soutenu : « En dépit des difficultés, le projet avance. »"
+ },
+ {
+  "id": 422,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « même si » et quel temps suit cette locution ?",
+  "back": "« Même si » exprime une concession avec l'indicatif, jamais le conditionnel dans la subordonnée. Exemple : « Même si tu arrivais en retard, nous t'attendrions. » La subordonnée est à l'imparfait, la principale au conditionnel."
+ },
+ {
+  "id": 423,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le rôle de « certes... mais » dans une argumentation écrite ?",
+  "back": "« Certes » reconnaît un argument adverse, puis « mais » le dépasse. Exemple : « Certes, le métro coûte cher, mais il est fiable. » Cette structure montre un raisonnement nuancé, très apprécié dans la tâche 3."
+ },
+ {
+  "id": 424,
+  "domain": "comprehension_ecrite",
+  "front": "Comment « quand même » et « tout de même » expriment-ils une concession ?",
+  "back": "Ces adverbes marquent que l'action a lieu malgré un obstacle. Exemple : « Il était malade, il est venu quand même. » Ils appartiennent à un registre courant. À l'écrit soigné, préférez « néanmoins » ou « toutefois »."
+ },
+ {
+  "id": 425,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la règle de concordance des temps avec « si » dans une hypothèse possible au futur ?",
+  "back": "On emploie « si » + présent dans la subordonnée et le futur simple dans la principale. Exemple : « Si tu t'inscris maintenant, tu recevras un rabais. » On n'écrit jamais « si tu t'inscriras »."
+ },
+ {
+  "id": 426,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprimer une hypothèse irréelle dans le présent avec « si » ?",
+  "back": "On utilise « si » + imparfait et le conditionnel présent dans la principale. Exemple : « Si j'avais plus de temps, je voyagerais. » Cette structure exprime un souhait ou une situation peu probable."
+ },
+ {
+  "id": 427,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprimer un regret ou une hypothèse irréelle dans le passé ?",
+  "back": "On emploie « si » + plus-que-parfait et le conditionnel passé. Exemple : « Si j'avais étudié davantage, j'aurais réussi. » Cette construction indique que la condition n'a pas été remplie."
+ },
+ {
+  "id": 428,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle locution hypothétique demande le subjonctif : « à condition que » ou « au cas où » ?",
+  "back": "« À condition que » prend le subjonctif : « Je viendrai, à condition que tu m'invites. » « Au cas où » prend le conditionnel : « Prends un parapluie, au cas où il pleuvrait. » Ne confondez pas les deux modes."
+ },
+ {
+  "id": 429,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « à moins que » et quelle particularité grammaticale entraîne-t-il ?",
+  "back": "« À moins que » veut dire « sauf si » et exige le subjonctif. Exemple : « Nous partons à midi, à moins qu'il ne neige. » Le « ne » explétif est facultatif en français moderne mais fréquent à l'écrit."
+ },
+ {
+  "id": 430,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprimer une hypothèse avec « en cas de » et « sinon » ?",
+  "back": "« En cas de » est suivi d'un nom : « En cas de retard, appelez-nous. » « Sinon » introduit ce qui arrive si la condition n'est pas remplie : « Partez tôt, sinon vous manquerez le train. »"
+ },
+ {
+  "id": 431,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « actuellement » et « en fait » en français ?",
+  "back": "« Actuellement » signifie « en ce moment » : « Actuellement, je cherche un emploi. » Ce n'est pas « actually » (faux ami). « En fait » introduit une précision ou une rectification et correspond bien à « actually » : « En fait, la réunion est reportée. »"
+ },
+ {
+  "id": 432,
+  "domain": "comprehension_ecrite",
+  "front": "Comment distinguer « emploi », « travail » et « poste » dans un courriel professionnel ?",
+  "back": "« Travail » désigne l'activité en général, « emploi » un travail rémunéré et « poste » une fonction précise dans une entreprise. Exemple : « J'ai postulé au poste de comptable dans votre société. »"
+ },
+ {
+  "id": 433,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la différence entre « se rappeler » et « se souvenir » ?",
+  "back": "« Se rappeler » se construit sans préposition : « Je me rappelle ce jour. » « Se souvenir » demande « de » : « Je me souviens de ce jour. » Les deux expriment la mémoire, mais la construction diffère."
+ },
+ {
+  "id": 434,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie le verbe « convenir » dans « Cette date me convient » ?",
+  "back": "Dans ce sens, « convenir » veut dire « être adapté, plaire ». Exemple : « Cette date me convient parfaitement. » Avec « de », il signifie « se mettre d'accord » : « Nous avons convenu d'un rendez-vous. »"
+ },
+ {
+  "id": 435,
+  "domain": "comprehension_ecrite",
+  "front": "Comment employer « afin de » et « pour » afin d'exprimer le but ?",
+  "back": "« Pour » et « afin de » sont suivis de l'infinitif si le sujet est le même : « J'écris afin de me plaindre. » « Afin que » ou « pour que » prend le subjonctif quand les sujets diffèrent : « afin que vous me répondiez »."
+ },
+ {
+  "id": 436,
+  "domain": "comprehension_ecrite",
+  "front": "Quels mots du vocabulaire de la lettre formelle permettent de commencer et de terminer un courriel ?",
+  "back": "Début : « Madame, Monsieur, » ou « Objet : ». Fin : « Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées. » Dans un courriel plus souple, « Cordialement » suffit. L'adresse doit être adaptée au destinataire."
+ },
+ {
+  "id": 437,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la nuance entre « grand » et « gros » ou entre « fort » et « solide » à l'écrit ?",
+  "back": "« Gros » décrit un volume ou une épaisseur : « un gros paquet ». « Grand » décrit la taille ou l'importance : « une grande ville ». « Fort » évoque l'intensité, « solide » la résistance. Choisissez avec précision."
+ },
+ {
+  "id": 438,
+  "domain": "comprehension_ecrite",
+  "front": "Comment utiliser « d'abord », « ensuite », « enfin » pour organiser une suite d'actions ?",
+  "back": "Ces connecteurs de séquence ordonnent un récit ou des conseils. Exemple : « D'abord, remplissez le formulaire ; ensuite, joignez vos documents ; enfin, envoyez le dossier. » Ils aident le lecteur à suivre votre texte."
+ },
+ {
+  "id": 439,
+  "domain": "comprehension_ecrite",
+  "front": "Quels mots introduisent un exemple dans un texte argumentatif ?",
+  "back": "« Par exemple », « notamment », « ainsi » et « comme » introduisent un exemple. Exemple : « Plusieurs services, notamment la bibliothèque, ferment tôt. » Un exemple précis rend l'argument plus convaincant dans la tâche 3."
+ },
+ {
+  "id": 440,
+  "domain": "comprehension_ecrite",
+  "front": "Comment conclure un texte avec « en conclusion », « en somme » ou « pour terminer » ?",
+  "back": "Ces locutions annoncent le dernier paragraphe. Exemple : « En somme, le télétravail présente plus d'avantages que d'inconvénients. » Évitez d'ajouter de nouveaux arguments après elles. Une conclusion résume et donne une opinion finale."
+ },
+ {
+  "id": 441,
+  "domain": "comprehension_ecrite",
+  "front": "Comment ajouter un argument avec « de plus », « en outre » et « par ailleurs » ?",
+  "back": "Ces connecteurs additionnent des idées. « De plus » est courant, « en outre » plus soutenu, « par ailleurs » ajoute un point différent. Exemple : « Le projet est coûteux ; en outre, il est long. »"
+ },
+ {
+  "id": 442,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « assister à » en français, par rapport à l'anglais « to assist » ?",
+  "back": "« Assister à » veut dire « être présent à », non « aider ». Exemple : « J'ai assisté à la conférence. » Pour « aider », on dit « aider » ou « prêter assistance ». C'est un faux ami fréquent."
+ },
+ {
+  "id": 443,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « librairie » et pourquoi ne pas le confondre avec « library » ?",
+  "back": "Une « librairie » vend des livres. Une « bibliothèque » prête des livres. Exemple : « J'ai acheté ce roman à la librairie, puis j'ai rendu mes livres à la bibliothèque. »"
+ },
+ {
+  "id": 444,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le sens de « actuel » et comment ne pas le confondre avec « actual » ?",
+  "back": "« Actuel » veut dire « de maintenant » : « la situation actuelle ». L'anglais « actual » se traduit par « réel » ou « véritable ». Exemple : « Le coût réel est plus élevé que prévu. »"
+ },
+ {
+  "id": 445,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « éventuellement » en français et quel faux ami anglais pose problème ?",
+  "back": "« Éventuellement » signifie « peut-être, si c'est possible ». Exemple : « Je viendrai éventuellement samedi. » L'anglais « eventually » se traduit par « finalement » ou « à la fin »."
+ },
+ {
+  "id": 446,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi « achever » n'est pas équivalent à « achieve » ?",
+  "back": "« Achever » veut dire « terminer » : « Il a achevé son rapport. » L'anglais « to achieve » correspond à « réussir » ou « atteindre » : « atteindre un objectif ». Le contexte guide le choix."
+ },
+ {
+  "id": 447,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le sens de « sensible » et comment le distinguer de « sensible » en anglais ?",
+  "back": "En français, « sensible » veut dire « qui ressent facilement les émotions » ou « délicat ». Exemple : « Il est très sensible aux critiques. » L'anglais « sensible » se traduit par « raisonnable » ou « judicieux »."
+ },
+ {
+  "id": 448,
+  "domain": "comprehension_ecrite",
+  "front": "Comment traduire « to attend a class » en évitant « attendre » ?",
+  "back": "On dit « suivre un cours » ou « assister à un cours ». Le verbe « attendre » signifie « to wait for ». Exemple : « J'attends le bus » mais « Je suis un cours de français »."
+ },
+ {
+  "id": 449,
+  "domain": "comprehension_ecrite",
+  "front": "Quel est le sens de « demander » et de « to demand » ?",
+  "back": "« Demander » est poli et ordinaire : « Je demande un renseignement. » L'anglais « to demand » est plus fort et se traduit par « exiger ». Exemple : « Le client exige un remboursement immédiat. »"
+ },
+ {
+  "id": 450,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « blesser » et pourquoi ne pas le confondre avec « to bless » ?",
+  "back": "« Blesser » veut dire « faire mal à quelqu'un », au sens physique ou moral. Exemple : « Il s'est blessé au genou. » « To bless » se traduit par « bénir ». Les deux mots ne partagent aucun sens."
+ },
+ {
+  "id": 451,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi « large » n'est-il pas équivalent à « large » en anglais ?",
+  "back": "« Large » décrit surtout la largeur : « une rue large ». Attention au faux ami : pour la quantité, on dit « une grande quantité d'eau » et non « une large quantité ». Mais « un large choix » et « une large majorité » sont corrects en français."
+ },
+ {
+  "id": 452,
+  "domain": "comprehension_ecrite",
+  "front": "Comment traduire « to realize » sans commettre un faux ami avec « réaliser » ?",
+  "back": "« Se rendre compte » est le plus naturel : « Je me suis rendu compte de mon erreur. » « Réaliser » veut aussi dire « accomplir » : « réaliser un projet ». L'usage au sens de « comprendre » est critiqué à l'écrit soigné."
+ },
+ {
+  "id": 453,
+  "domain": "comprehension_ecrite",
+  "front": "Comment éviter l'erreur de « supporter » dans le sens de « to support » ?",
+  "back": "« Supporter » veut dire « tolérer, endurer » : « Je ne supporte pas le bruit. » Pour « soutenir », on dit « soutenir », « appuyer » ou « aider ». Exemple : « Mes parents m'ont soutenu pendant mes études. »"
+ },
+ {
+  "id": 454,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi « ancien » est-il un faux ami avec « ancient » ?",
+  "back": "« Ancien » se place avant le nom et veut dire « qui n'est plus ». Exemple : « mon ancien collègue ». Après le nom, il signifie « vieux ». « Ancient » se traduit par « antique ». Exemple : « une ville antique »."
+ },
+ {
+  "id": 455,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « sympathique » et comment ne pas le confondre avec « sympathetic » ?",
+  "back": "« Sympathique » veut dire « agréable, amical » : « Un voisin sympathique. » « Sympathetic » se traduit par « compatissant ». Exemple : « Il s'est montré compatissant devant mon deuil. »"
+ },
+ {
+  "id": 456,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « magasiner » en français canadien, et quel équivalent standard trouve-t-on en France ?",
+  "back": "« Magasiner » signifie « faire des achats dans les magasins ». En France, on dit « faire les magasins » ou « faire du shopping ». Exemple : « Je vais magasiner avec ma sœur. » Le verbe est correct au Canada."
+ },
+ {
+  "id": 457,
+  "domain": "comprehension_ecrite",
+  "front": "Comment dit-on « weekend » et « fin de semaine » au Canada ?",
+  "back": "Au Québec, on dit couramment « la fin de semaine » pour « le week-end ». Exemple : « Que fais-tu en fin de semaine ? » Les deux formes sont comprises au Canada ; à l'écrit, préférez « week-end » ou « fin de semaine » selon le contexte."
+ },
+ {
+  "id": 458,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « souper » au Québec par rapport à « dîner » ?",
+  "back": "Au Québec, le repas du matin est le « déjeuner », celui de midi le « dîner » et celui du soir le « souper ». En France, on dit « petit-déjeuner », « déjeuner » et « dîner ». Cette différence peut piéger à l'écoute."
+ },
+ {
+  "id": 459,
+  "domain": "comprehension_ecrite",
+  "front": "Comment dit-on « voiture » de façon familière au Québec ?",
+  "back": "Au Québec, « char » est un mot familier pour « voiture », et « auto » est plus neutre. Exemple : « Je prends mon auto pour aller travailler. » À l'écrit, préférez « voiture » ou « auto »."
+ },
+ {
+  "id": 460,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « stationnement » comparé à « parking » ?",
+  "back": "Au Canada, « stationnement » désigne l'endroit où l'on gare sa voiture. Exemple : « Le stationnement est gratuit. » « Parking » est un anglicisme critiqué, mais courant en France. Pour une lettre formelle, écrivez « stationnement »."
+ },
+ {
+  "id": 461,
+  "domain": "comprehension_ecrite",
+  "front": "Comment les Canadiens francophones disent-ils « courriel » plutôt que « email » ?",
+  "back": "« Courriel » est le mot officiel au Canada pour « message électronique ». Exemple : « Envoyez-moi un courriel. » C'est la forme canadienne et correcte ; en France, « mail » est surtout employé."
+ },
+ {
+  "id": 462,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « fin de session » ou « session » dans le milieu universitaire québécois ?",
+  "back": "Au Québec, une « session » est un trimestre universitaire, et on dit « session d'automne » ou « session d'hiver ». Exemple : « Mes examens de fin de session commencent lundi. » En France, on dit « semestre »."
+ },
+ {
+  "id": 463,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « dépanneur » dans le français du Québec ?",
+  "back": "Un « dépanneur » est un petit commerce de proximité ouvert tard, qui vend lait, boissons, journaux. Exemple : « Je passe au dépanneur chercher du lait. » En France, on dirait « épicerie » ou « supérette »."
+ },
+ {
+  "id": 464,
+  "domain": "comprehension_ecrite",
+  "front": "Comment dit-on « déjeuner » ou « petit-déjeuner » au Canada ?",
+  "back": "Au Canada français, le repas du matin s'appelle « déjeuner ». Exemple : « Je prends mon déjeuner à sept heures. » Ce mot ne signifie donc pas le repas de midi comme en France. Faites attention en compréhension."
+ },
+ {
+  "id": 465,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « liqueur » dans les expressions du Canada ?",
+  "back": "Au Québec, « liqueur » désigne une boisson gazeuse, comme un soda. Exemple : « Je prends une liqueur avec mon repas. » Ce n'est pas un alcool fort. En France, on dit « boisson gazeuse » ou « soda »."
+ },
+ {
+  "id": 466,
+  "domain": "comprehension_ecrite",
+  "front": "Comment les Québécois disent-ils « chandail » pour un vêtement ?",
+  "back": "« Chandail » désigne un tricot, un pull ou un maillot. Exemple : « Mets ton chandail, il fait froid. » En France, on dit « pull ». Au Canada, le chandail de hockey est un maillot."
+ },
+ {
+  "id": 467,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « tuque » et dans quel contexte l'entend-on ?",
+  "back": "La « tuque » est un bonnet de laine porté l'hiver. Exemple : « Mets ta tuque et tes mitaines. » C'est un mot canadien courant. En France, on dit « bonnet »."
+ },
+ {
+  "id": 468,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « mitaines » et « gants » au Canada ?",
+  "back": "Une « mitaine » est un gant sans séparation des doigts, sauf le pouce, très chaud en hiver. Exemple : « Il neige, prends tes mitaines. » Le terme « gants » désigne ceux avec doigts séparés."
+ },
+ {
+  "id": 469,
+  "domain": "comprehension_ecrite",
+  "front": "Comment dit-on « avoir de la difficulté » ou « avoir du mal » au Canada ?",
+  "back": "Les deux sont corrects. Au Canada, « avoir de la difficulté à + infinitif » est très courant. Exemple : « J'ai de la difficulté à comprendre ce texte. » En France, « avoir du mal à » est plus fréquent."
+ },
+ {
+  "id": 470,
+  "domain": "comprehension_ecrite",
+  "front": "Que signifie « bienvenue » au Québec comme réponse à « merci » ?",
+  "back": "Au Québec, « bienvenue » répond à « merci » et équivaut à « de rien » ou « je vous en prie ». Exemple : « Merci pour votre aide. Réponse : Bienvenue ! » Cet usage est à connaître en compréhension orale et écrite."
+ },
+ {
+  "id": 471,
+  "domain": "comprehension_ecrite",
+  "front": "Que veut dire « blonde » ou « chum » pour désigner un conjoint dans le français québécois ?",
+  "back": "Au Québec, un « chum » est un petit ami et une « blonde » une petite amie, parfois un conjoint. Ces mots sont familiers. À l'écrit formel, préférez « mon conjoint » ou « mon ami »."
+ },
+ {
+  "id": 472,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la durée totale de l'expression écrite au TCF Canada et combien de tâches comporte-t-elle ?",
+  "back": "L'expression écrite dure 60 minutes et comporte trois tâches. Prévoyez environ 10 minutes pour la tâche 1, 20 pour la tâche 2, 25 pour la tâche 3 et 5 pour la relecture."
+ },
+ {
+  "id": 473,
+  "domain": "comprehension_ecrite",
+  "front": "Combien de mots faut-il écrire à la tâche 1 de l'expression écrite ?",
+  "back": "La tâche 1 demande entre 60 et 120 mots. Il s'agit généralement d'un message ou d'un courriel court. Respectez la fourchette : un texte trop court ne montre pas assez de langue, un texte trop long fait perdre du temps."
+ },
+ {
+  "id": 474,
+  "domain": "comprehension_ecrite",
+  "front": "Combien de mots la tâche 2 de l'expression écrite exige-t-elle ?",
+  "back": "La tâche 2 demande entre 120 et 150 mots. On y raconte une expérience ou on rédige un texte plus développé. Comptez vos mots avant de terminer pour rester dans la fourchette."
+ },
+ {
+  "id": 475,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle est la longueur demandée pour la tâche 3 de l'expression écrite ?",
+  "back": "La tâche 3 demande entre 120 et 180 mots. Il faut présenter et défendre un point de vue. Le texte est plus argumenté que dans les tâches 1 et 2, avec introduction, arguments et conclusion."
+ },
+ {
+  "id": 476,
+  "domain": "comprehension_ecrite",
+  "front": "Comment organiser un courriel pour la tâche 1 : de quoi se compose-t-il ?",
+  "back": "Un courriel se compose d'un objet, d'une salutation, d'un corps de texte et d'une formule finale. Exemple de plan : saluer, donner la raison du message, détailler deux idées, remercier ou conclure, puis signer."
+ },
+ {
+  "id": 477,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle formule d'appel convient à un courriel adressé à un ami, à la tâche 1 ?",
+  "back": "« Salut Marc, » ou « Cher Marc, » conviennent entre amis. Au registre familier, on tutoie. Terminez par « À bientôt » ou « Amicalement ». Adaptez le registre au destinataire indiqué dans la consigne."
+ },
+ {
+  "id": 478,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle formule d'appel et de politesse convient à un courrier adressé à un directeur ?",
+  "back": "Écrivez « Madame la Directrice, » ou « Monsieur le Directeur, ». Vouvoyez. Terminez par « Veuillez agréer, Madame la Directrice, l'expression de mes salutations distinguées. » (ou « Monsieur le Directeur »). Évitez le tutoiement et les expressions familières."
+ },
+ {
+  "id": 479,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles expressions utiles pour demander un renseignement dans un message formel ?",
+  "back": "« Je voudrais savoir si », « Pourriez-vous m'indiquer », « Je me permets de vous écrire afin de ». Exemple : « Pourriez-vous m'indiquer les horaires du cours ? » Ces tournures polies conviennent bien à la tâche 1."
+ },
+ {
+  "id": 480,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles expressions utiles pour remercier et s'excuser dans un courriel à la tâche 1 ?",
+  "back": "Pour remercier : « Je vous remercie de votre aide », « Merci infiniment ». Pour s'excuser : « Je suis désolé de », « Veuillez m'excuser pour ». Exemple : « Je suis désolé de ne pas pouvoir venir samedi. »"
+ },
+ {
+  "id": 481,
+  "domain": "comprehension_ecrite",
+  "front": "Comment inviter quelqu'un ou proposer un rendez-vous dans un message de la tâche 1 ?",
+  "back": "« Je t'invite à », « Seras-tu libre samedi ? », « Je te propose de nous retrouver à midi ». Précisez la date, l'heure et le lieu. Exemple : « Je t'invite à dîner chez moi dimanche à 18 h. »"
+ },
+ {
+  "id": 482,
+  "domain": "comprehension_ecrite",
+  "front": "Quel plan simple suivre pour la tâche 2, où l'on raconte une expérience ?",
+  "back": "Plan efficace : présenter le contexte, raconter l'événement dans l'ordre, donner son ressenti, puis conclure. Utilisez des marqueurs de temps : « d'abord », « puis », « après ». Employez le passé composé et l'imparfait avec soin."
+ },
+ {
+  "id": 483,
+  "domain": "comprehension_ecrite",
+  "front": "Quels temps verbaux utiliser pour raconter une expérience passée à la tâche 2 ?",
+  "back": "Le passé composé exprime les actions principales, l'imparfait décrit le décor et les habitudes. Exemple : « Il pleuvait quand je suis arrivé. » Évitez le mélange confus avec le présent."
+ },
+ {
+  "id": 484,
+  "domain": "comprehension_ecrite",
+  "front": "Quels marqueurs de temps aident à structurer un récit dans la tâche 2 ?",
+  "back": "« Il y a deux ans », « le lendemain », « pendant que », « après quelques minutes », « finalement ». Exemple : « Le lendemain, j'ai reçu une réponse. » Ils rendent le récit clair et logique."
+ },
+ {
+  "id": 485,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprimer ses sentiments et son appréciation à la tâche 2 ?",
+  "back": "« J'étais ravi de », « J'ai été déçu par », « Cela m'a surpris ». Exemple : « J'ai été ravi de découvrir cette ville. » Variez le vocabulaire des émotions plutôt que de répéter « c'était bien »."
+ },
+ {
+  "id": 486,
+  "domain": "comprehension_ecrite",
+  "front": "Quel plan en trois parties adopter à la tâche 3 pour défendre un point de vue ?",
+  "back": "Introduction (présenter le sujet et sa position), développement (deux arguments avec exemples, plus une nuance) et conclusion (rappel de l'opinion). Exemple de phrase d'ouverture : « De nos jours, le télétravail est un sujet de débat. »"
+ },
+ {
+  "id": 487,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles expressions utiles pour donner son opinion à la tâche 3 ?",
+  "back": "« À mon avis », « Je pense que », « Selon moi », « Il me semble que ». Exemple : « À mon avis, l'école devrait commencer plus tard. » Alternez-les pour éviter la répétition et gardez le ton posé."
+ },
+ {
+  "id": 488,
+  "domain": "comprehension_ecrite",
+  "front": "Comment introduire un point de vue opposé dans un texte argumentatif de la tâche 3 ?",
+  "back": "« Certains pensent que », « On pourrait objecter que », « Il est vrai que ». Exemple : « Certains pensent que la voiture est indispensable ; pourtant, le transport collectif progresse. » Réfutez ensuite l'idée opposée."
+ },
+ {
+  "id": 489,
+  "domain": "comprehension_ecrite",
+  "front": "Comment formuler une introduction accrocheuse à la tâche 3 en une ou deux phrases ?",
+  "back": "Posez le thème, puis annoncez votre position. Exemple : « Les réseaux sociaux occupent une place croissante dans notre quotidien. Selon moi, ils sont utiles à condition d'en limiter l'usage. » Évitez les introductions trop longues."
+ },
+ {
+  "id": 490,
+  "domain": "comprehension_ecrite",
+  "front": "Comment rédiger une conclusion efficace à la tâche 3 ?",
+  "back": "Résumez votre position sans répéter les phrases mot à mot, puis ouvrez éventuellement sur une idée. Exemple : « En somme, les avantages l'emportent sur les inconvénients, mais il faut rester vigilant. » Restez dans la limite de 180 mots."
+ },
+ {
+  "id": 491,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles erreurs fréquentes à l'écrit font perdre des points au TCF Canada ?",
+  "back": "Accords du pluriel et du féminin, confusion entre « a » et « à », « ce » et « se », conjugaison, orthographe des accents. Relisez toujours votre texte pendant les cinq dernières minutes."
+ },
+ {
+  "id": 492,
+  "domain": "comprehension_ecrite",
+  "front": "Comment gérer le temps de 60 minutes pour les trois tâches de l'expression écrite ?",
+  "back": "Prévoyez environ 10 minutes pour la tâche 1, 20 minutes pour la tâche 2, 25 minutes pour la tâche 3 et 5 minutes pour la relecture. Un brouillon court aide à structurer chaque texte. Seul ce qui est écrit dans le livret de réponses est évalué."
+ },
+ {
+  "id": 493,
+  "domain": "comprehension_ecrite",
+  "front": "Pourquoi faut-il respecter le nombre de mots demandé dans chaque tâche ?",
+  "back": "Écrire trop peu empêche de développer le sujet, écrire beaucoup trop fait perdre du temps et multiplie les erreurs. Comptez les mots d'une ligne puis multipliez. Respectez les fourchettes : 60 à 120, 120 à 150, 120 à 180."
+ },
+ {
+  "id": 494,
+  "domain": "comprehension_ecrite",
+  "front": "Comment la note de l'expression écrite est-elle exprimée au TCF Canada ?",
+  "back": "La note est donnée sur 20, puis convertie en NCLC ou CLB. L'expression écrite est évaluée par France Éducation international. Il n'y a pas de QCM pour cette épreuve."
+ },
+ {
+  "id": 495,
+  "domain": "comprehension_ecrite",
+  "front": "Quels critères pouvez-vous utiliser pour vous auto-évaluer à l'écrit ?",
+  "back": "Vérifiez si la consigne est respectée, si le texte est cohérent et bien organisé, si le vocabulaire est varié et si la grammaire est correcte. Les connecteurs logiques aident la cohérence : « donc », « mais », « de plus ». Ce sont des critères d'entraînement, pas la grille officielle."
+ },
+ {
+  "id": 496,
+  "domain": "comprehension_ecrite",
+  "front": "Comment éviter les répétitions de mots dans un texte de 120 mots ?",
+  "back": "Utilisez des synonymes et des pronoms. Exemple : au lieu de répéter « important », écrivez « essentiel » ou « capital ». Remplacez un nom répété par « il », « elle », « cela » ou « ce projet »."
+ },
+ {
+  "id": 497,
+  "domain": "comprehension_ecrite",
+  "front": "Quelle différence de registre entre un message à un ami et une lettre à un employeur ?",
+  "back": "À un ami, on tutoie, on emploie des phrases courtes et familières. À un employeur, on vouvoie, on utilise un vocabulaire soigné et des formules de politesse. Le registre est évalué dans la tâche 1."
+ },
+ {
+  "id": 498,
+  "domain": "comprehension_ecrite",
+  "front": "Comment décrire un problème dans une lettre de réclamation à la tâche 1 ou 2 ?",
+  "back": "Exposez le fait, puis la demande. Exemple : « J'ai acheté cet appareil le 5 mars ; il ne fonctionne plus. Je vous demande de le remplacer. » Restez poli et précis, avec dates et détails."
+ },
+ {
+  "id": 499,
+  "domain": "comprehension_ecrite",
+  "front": "Quelles expressions utiles pour conseiller ou recommander quelque chose dans un message ?",
+  "back": "« Je te conseille de », « Il vaudrait mieux », « Pourquoi ne pas ». Exemple : « Je te conseille de réserver ton billet tôt. » Le conditionnel et l'impératif sont très utiles dans cette fonction."
+ },
+ {
+  "id": 500,
+  "domain": "comprehension_ecrite",
+  "front": "Comment exprimer une préférence ou un choix dans un texte de la tâche 2 ou 3 ?",
+  "back": "« Je préfère... à... », « J'opte pour », « Je choisirais plutôt ». Exemple : « Je préfère le train à l'avion parce qu'il est plus confortable. » Justifiez toujours votre choix par une raison."
+ }
+]

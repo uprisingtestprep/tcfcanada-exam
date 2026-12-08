@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCF Canada : pratique de l'expression écrite et orale</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f4f6fb;color:#1b2540}
+header{background:#1B3A6B;color:#fff;padding:14px 20px;font-size:1.15em}
+main{max-width:860px;margin:0 auto;padding:18px}
+.card{background:#fff;border-radius:10px;padding:16px;margin:12px 0;box-shadow:0 1px 4px #0002}
+button{background:#1B3A6B;color:#fff;border:0;border-radius:6px;padding:9px 14px;font-size:1em;cursor:pointer;margin:3px}
+button.alt{background:#0A7E8C} button:disabled{opacity:.5}
+textarea{width:100%;min-height:220px;font-size:1.05em;padding:10px;box-sizing:border-box}
+.timer{font-size:2em;font-weight:700;color:#1B3A6B}.warn{color:#b00020}
+.doc{background:#eef3ff;border-left:4px solid #1B3A6B;padding:8px 12px;margin:8px 0}
+ul.check{list-style:none;padding:0}ul.check li{margin:6px 0}
+small{color:#556}
+</style></head><body>
+<header>TCF Canada : pratique de l'expression écrite et de l'expression orale</header>
+<main id="app"></main>
+<script src="prompts.js"></script>
+<script>
+const CODE="TCFCANADA9000";
+const app=document.getElementById("app");
+const P=window.TCF_PROMPTS;
+let timer=null;
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function stopTimer(){if(timer){clearInterval(timer);timer=null;}}
+function gate(){
+  if(localStorage.getItem("tcf_practice_ok")==="1")return home();
+  app.innerHTML=`<div class="card"><h2>Code d'accès</h2><p>Entrez le code d'accès du simulateur.</p>
+  <input id="c" style="font-size:1.1em;padding:8px"><button onclick="chk()">Entrer</button><p id="e" class="warn"></p></div>`;
+}
+function chk(){if(document.getElementById("c").value.trim().toUpperCase()===CODE){localStorage.setItem("tcf_practice_ok","1");home();}else document.getElementById("e").textContent="Code incorrect.";}
+function home(){
+  stopTimer();
+  const ws=[...new Set(P.writing.map(t=>t.sitting))], ss=[...new Set(P.speaking.map(t=>t.sitting))];
+  app.innerHTML=`<div class="card"><h2>Expression écrite</h2><p>3 tâches en 60 minutes (10 + 20 + 30 minutes conseillées). Chronomètre réel, compteur de mots, modèle de réponse et grille d'auto-évaluation.</p>
+  ${ws.map(s=>`<button onclick="sitting('writing','${s}')">${s}</button>`).join("")}</div>
+  <div class="card"><h2>Expression orale</h2><p>3 tâches en 12 minutes environ : tâche 1 (2 min, sans préparation), tâche 2 (5 min 30, 2 min de préparation), tâche 3 (4 min 30, sans préparation). Parlez à voix haute, de préférence en vous enregistrant.</p>
+  ${ss.map(s=>`<button class="alt" onclick="sitting('speaking','${s}')">${s}</button>`).join("")}</div>
+  <p><small>Ces exercices sont à corriger vous-même : un programme ne peut pas noter votre français. Le TCF Canada est noté par France Education international.</small></p>`;
+}
+function sitting(kind,id){
+  stopTimer();
+  const ts=P[kind].filter(t=>t.sitting===id);
+  app.innerHTML=`<p><button onclick="home()">Retour</button></p><h2>${id}</h2>`+ts.map(t=>`<div class="card"><h3>Tâche ${t.task}</h3><button onclick='task("${kind}","${id}",${t.task})'>Commencer</button></div>`).join("");
+}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function words(t){return (t.trim().match(/\S+/g)||[]).length;}
+function task(kind,id,n){
+  stopTimer();
+  const t=P[kind].find(x=>x.sitting===id&&x.task===n);
+  const docs=(t.documents||[]).map((d,i)=>`<div class="doc"><b>Document ${i+1}</b><br>${esc(d)}</div>`).join("");
+  const cues=(t.examiner_cues||[]);
+  const check=`<ul class="check">${t.checklist.map(c=>`<li><label><input type="checkbox"> ${esc(c)}</label></li>`).join("")}</ul>`;
+  if(kind==="writing"){
+    let left=t.minutes*60;
+    app.innerHTML=`<p><button onclick="sitting('writing','${id}')">Retour</button></p><div class="card"><h2>${id} : tâche ${n}</h2><div class="timer" id="tm">${fmt(left)}</div>
+    <p>${esc(t.instructions)}</p>${docs}<p><small>${t.min_words} à ${t.max_words} mots.</small></p>
+    <textarea id="ta" placeholder="Écrivez votre texte ici"></textarea><p id="wc"></p>
+    <button onclick="reveal()">Terminer et voir le modèle</button></div><div id="after"></div>`;
+    const ta=document.getElementById("ta"),wc=document.getElementById("wc");
+    ta.addEventListener("input",()=>{const w=words(ta.value);wc.innerHTML=`${w} mots`+(w<t.min_words?` <span class="warn">(minimum ${t.min_words})</span>`:w>t.max_words?` <span class="warn">(maximum ${t.max_words})</span>`:"");});
+    timer=setInterval(()=>{left--;const e=document.getElementById("tm");if(!e){stopTimer();return;}e.textContent=fmt(Math.max(left,0));if(left<=0){stopTimer();e.classList.add("warn");}},1000);
+    window.reveal=()=>{stopTimer();document.getElementById("after").innerHTML=`<div class="card"><h3>Modèle de réponse</h3><p style="white-space:pre-wrap">${esc(t.model_answer)}</p><p><small>${esc(t.nclc_note||"")}</small></p><h3>Auto-évaluation</h3>${check}</div>`;};
+  }else{
+    let phase=t.minutes_prep>0?"prep":"talk", left=(phase==="prep"?t.minutes_prep:t.minutes_speaking)*60;
+    app.innerHTML=`<p><button onclick="sitting('speaking','${id}')">Retour</button></p><div class="card"><h2>${id} : tâche ${n}</h2><div id="ph"></div><div class="timer" id="tm"></div>
+    <p>${esc(t.instructions)}</p>${cues.length?`<p><small>L'examinateur peut dire ou faire : ${cues.map(esc).join(" / ")}</small></p>`:""}
+    <button onclick="reveal()">Terminer et voir le modèle</button></div><div id="after"></div>`;
+    const draw=()=>{document.getElementById("ph").innerHTML=phase==="prep"?"<b>Préparation</b>":"<b>À vous de parler</b>";document.getElementById("tm").textContent=fmt(Math.round(left));};
+    draw();
+    timer=setInterval(()=>{left--;if(!document.getElementById("tm")){stopTimer();return;}
+      if(left<=0){if(phase==="prep"){phase="talk";left=t.minutes_speaking*60;}else{stopTimer();document.getElementById("tm").textContent="00:00";return;}}draw();},1000);
+    window.reveal=()=>{stopTimer();document.getElementById("after").innerHTML=`<div class="card"><h3>Exemple de réponse (extrait)</h3><p style="white-space:pre-wrap">${esc(t.model_answer)}</p><p><small>C'est un exemple plus court que la durée réelle : développez davantage dans votre propre réponse.</small></p><h3>Auto-évaluation</h3>${check}</div>`;};
+  }
+}
+gate();
+</script></body></html>
